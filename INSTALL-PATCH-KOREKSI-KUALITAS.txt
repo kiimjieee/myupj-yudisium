@@ -1,0 +1,33 @@
+PATCH KOREKSI KUALITAS — MYUPJ YUDISIUM
+
+1. BACKUP TERLEBIH DAHULU
+   - Salin folder project yang sedang berjalan.
+   - Export database MySQL melalui phpMyAdmin.
+   - Jangan melewatkan backup karena patch ini mengganti file controller, middleware, service, route, dan view.
+
+2. PASANG FILE
+   - Ekstrak ZIP patch ke folder root project: C:\xampp\htdocs\myupj-yudisium-srs
+   - Pilih gabungkan/replace file ketika diminta.
+   - Jangan menghapus .env, storage, vendor, node_modules, atau file upload lokal.
+
+3. BERSIHKAN CACHE LARAVEL
+   Buka CMD/Terminal di folder project lalu jalankan:
+       php artisan optimize:clear
+
+   Patch ini TIDAK menambah migration dan tidak membutuhkan db:migrate, migrate:fresh, db:seed, atau reset database.
+
+4. OPSIONAL: JALANKAN UNIT TEST
+   Aktifkan ekstensi PHP `dom`, `mbstring`, dan `xmlwriter` pada konfigurasi PHP yang digunakan terminal XAMPP, lalu jalankan:
+       vendor\bin\phpunit
+
+5. UJI MANUAL DI BROWSER
+   - Login sebagai Tim ICT/admin; coba buka rute verifikasi Kaprodi, Validasi Unit, Pengecekan Akhir, dan Rekap secara langsung. Akses keputusan harus ditolak. Monitoring tetap hanya baca.
+   - Login sebagai petugas Biro Pendidikan; pastikan kandidat dengan KRS historis belum jelas muncul di panel klarifikasi. Coba hasil `issue`, lalu impor CSV ulang: penahanan harus tetap ada. Setelah pemeriksaan manual dengan referensi yang sah, pilih `clear`; kelayakan akademik dihitung ulang.
+   - Periksa nilai SKS, IPK, KOTA, MKU, dan aturan pilihan berdasarkan aturan program yang tersimpan.
+   - Uji persyaratan dengan required_count 3; status baru terpenuhi setelah tiga file disetujui. Ringkasan kelayakan dan daftar pemenuhan harus menunjukkan hasil yang sama.
+   - Jalankan alur Mahasiswa -> (Dosen PA jika terdaftar) -> Kaprodi -> seluruh Unit/Biro -> Fakultas -> Rekap.
+   - Periksa foto gedung pada dashboard setiap role.
+
+CATATAN
+- Integrasi MyUPJ/SIAKAD/keuangan resmi tidak disertakan; seluruh pemeriksaan sumber eksternal tetap manual dan harus mencatat referensi.
+- Jangan bagikan ZIP project yang berisi .env, CSV akun, atau data pribadi mahasiswa.

@@ -1,0 +1,42 @@
+PERUBAHAN ADMIN UNIT MYUPJ YUDISIUM
+====================================
+
+Akun berikut dihapus dari prototype:
+- admin_ftd
+- admin_jcal
+- admin_kti_kp
+- admin_kti_ta
+- admin_pas_foto
+- admin_skbp
+- admin_tlc
+
+Unit aktif yang tersisa:
+- admin_keuangan (Biro Keuangan)
+- admin_biro_pendidikan (Biro Pendidikan)
+- admin_umum (Biro Umum)
+
+Perubahan ini juga menghapus antrean approval aktif untuk tujuh unit yang dihapus.
+Checklist lama dari workbook (FTD/TLC/JCAL/SKBP/KTI KP/KTI TA/Pas Foto) tetap
+tersimpan di snapshot historis mahasiswa, tetapi tidak menjadi tahap approval aktif.
+Data mahasiswa, akun mahasiswa, dokumen upload, draft pengajuan, dan database lain
+tidak dihapus oleh seeder cleanup khusus ini.
+
+CARA MEMASANG KE PROJECT YANG SUDAH ADA
+1. Hentikan server Laravel dengan Ctrl+C.
+2. Backup folder project dan database melalui phpMyAdmin.
+3. Ekstrak isi ZIP ini langsung ke root project:
+   C:\xampp\htdocs\myupj-yudisium-srs
+4. Buka PowerShell di root project, jalankan:
+   php artisan db:seed --class="Database\Seeders\RemoveObsoleteUnitAdminsSeeder"
+   php artisan optimize:clear
+5. Jalankan kembali:
+   php artisan serve --host=127.0.0.1 --port=8000
+6. Refresh browser dengan Ctrl+F5.
+
+PENTING
+- Jangan menjalankan php artisan db:seed biasa hanya untuk perubahan ini, karena
+  DatabaseSeeder memanggil seeder cohort prototype yang menyegarkan draft demo.
+- Jangan menjalankan migrate:fresh.
+- Seeder cleanup khusus di atas hanya menghapus tujuh user, tujuh unit, dan
+  approval yang terkait dengan tujuh unit itu. Tidak menyentuh data mahasiswa.
+- Tidak ada CSS, login, ganti-password, atau tampilan dokumen yang diubah oleh patch ini.

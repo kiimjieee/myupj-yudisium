@@ -1,0 +1,36 @@
+KOREKSI ROLE PAK CAHYONO
+=======================
+
+Perubahan:
+- Username: dosen_cahyono_budy_santoso
+- Nama: Dr Cahyono Budy Santoso, S.T., M.M.S.I.
+- Role aktif: Kaprodi Sistem Informasi saja
+- Role dosen_pa: dihapus
+- Akun tidak ditampilkan sebagai Dosen PA dan tidak memiliki akses antrean verifikasi Dosen PA.
+- Beliau tetap tercatat sebagai dosen secara jabatan/identitas, tetapi bukan dosen pembimbing akademik dalam aplikasi.
+
+PILIH CARA PEMASANGAN
+---------------------
+A. Jika patch multi-role sebelumnya sudah dipasang dan migrasi user_roles sudah dijalankan:
+   php artisan db:seed --class="Database\Seeders\CahyonoKaprodiOnlySeeder"
+
+B. Jika baru akan memasang patch multi-role dan belum menjalankan seedernya:
+   Gunakan RoleAndLecturerSetupSeeder versi di ZIP koreksi ini:
+   php artisan migrate
+   php artisan db:seed --class="Database\Seeders\RoleAndLecturerSetupSeeder"
+
+Setelah itu jalankan:
+   php artisan optimize:clear
+   php artisan view:clear
+
+Logout lalu login kembali dengan:
+   Username: dosen_cahyono_budy_santoso
+   Password: password
+
+Akun hanya akan membuka konteks Kaprodi Sistem Informasi.
+
+PENTING:
+- Backup database sebelum menjalankan seeder.
+- Jangan jalankan migrate:fresh.
+- Jangan menjalankan DatabaseSeeder utama untuk koreksi ini.
+- Tidak ada mahasiswa, dokumen, atau riwayat pengajuan yang dihapus oleh seeder koreksi khusus.

@@ -1,0 +1,23 @@
+/* Background gedung kampus untuk semua halaman setelah login.
+   Mencakup layout aplikasi dan portal pemilihan modul/role.
+   Halaman login dan ganti password tetap tidak memakai stylesheet ini. */
+body.app-body,
+body.gate-body {
+    min-height: 100vh;
+    background-color: #eaf2fc !important;
+    background-image:
+        linear-gradient(135deg, rgba(239, 246, 255, 0.79), rgba(232, 242, 254, 0.83)),
+        url('../images/background-gedung-upj.jpg') !important;
+    background-position: center center !important;
+    background-repeat: no-repeat !important;
+    background-size: cover !important;
+    background-attachment: fixed !important;
+}
+
+@media (max-width: 768px) {
+    body.app-body,
+    body.gate-body {
+        background-attachment: scroll !important;
+        background-position: center top !important;
+    }
+}

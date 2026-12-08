@@ -1,0 +1,17 @@
+/* MyUPJ profile + single academic module adjustments */
+.gate-module-grid-single {
+    grid-template-columns: minmax(210px, 230px) !important;
+    justify-content: start;
+}
+.gate-module-grid-single .gate-module-card {
+    min-height: 190px;
+    width: 100%;
+}
+.gate-profile-facts > div {
+    min-height: 62px;
+}
+@media (max-width: 700px) {
+    .gate-module-grid-single {
+        grid-template-columns: minmax(0, 1fr) !important;
+    }
+}

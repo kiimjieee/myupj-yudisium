@@ -1,0 +1,50 @@
+DAFTAR ROLE DAN JOBDESK — SESUAI SRS v1.2
+
+1. MAHASISWA (role teknis: mahasiswa)
+   - Melihat persyaratan dan status kelayakan miliknya sendiri.
+   - Mendaftar mandiri saat periode dibuka dan status eligible.
+   - Melengkapi data dan mengunggah dokumen bukti.
+   - Melihat hasil validasi, catatan penolakan, dan notifikasi.
+
+2. KAPRODI / SEKPRODI (role teknis: kaprodi, sekprodi)
+   - Melihat mahasiswa eligible pada program studinya.
+   - Mendaftarkan peserta secara bulk.
+   - Memantau status kelengkapan mahasiswa pada program studinya.
+   - Bukan tahap approval akademik yang terpisah; verifikasi akademik dilakukan Prodi.
+
+3. PRODI (role teknis: prodi)
+   - Memverifikasi persyaratan akademik mahasiswa sesuai kurikulum dan aturan prodi.
+   - Memeriksa SKS, nilai, mata kuliah wajib/pilihan, dan dokumen yang menjadi kewenangannya.
+   - Menyetujui atau mengembalikan persyaratan dengan catatan.
+
+4. UNIT TERKAIT (role teknis: admin_unit; satu akun per unit)
+   - Memvalidasi persyaratan sesuai kewenangan unit.
+   - Unit aktif prototype: Biro Keuangan, Biro Pendidikan, dan Biro Umum.
+   - Checklist FTD, TLC, JCAL, SKBP, KTI KP, KTI TA, dan Pas Foto hanya disimpan sebagai snapshot historis workbook, bukan antrean validasi aktif.
+   - Setiap keputusan Valid/Belum Valid dicatat beserta petugas, waktu, dan catatan.
+
+5. FAKULTAS / DEKAN (role teknis: fakultas)
+   - Memantau calon peserta lintas program studi.
+   - Melakukan pengecekan akhir terhadap mahasiswa yang telah terdaftar.
+   - Menghasilkan rekap peserta yang layak untuk mendukung pleno Yudisium.
+
+6. BP / ADMIN / TIM ICT (role teknis: admin)
+   - Mengelola periode Yudisium.
+   - Mengelola aturan persyaratan per program studi/peminatan.
+   - Mengelola data dan akun serta memantau proses secara keseluruhan.
+
+AKUN DEMO
+- BP/Admin / Tim ICT: tim_ict
+- Mahasiswa: username adalah NIM.
+- Prodi: prodi_ars, prodi_dkv, prodi_dp, prodi_inf, prodi_sif, prodi_tsp, prodi_ppar.
+- Kaprodi: kaprodi_<kode>; Sekprodi: sekprodi_<kode>.
+- Unit aktif: admin_keuangan, admin_biro_pendidikan, admin_umum.
+- Fakultas/Dekan: fakultas_dekan.
+- Password awal seluruh akun demo: password.
+
+CATATAN
+- SRS mengelompokkan pengguna menjadi enam kategori seperti di atas.
+- Dosen PA pada workbook disimpan sebagai metadata pembimbing mahasiswa, bukan aktor
+  approval tersendiri pada SRS v1.2.
+- Data 63 mahasiswa adalah sampel prototype dari workbook. Rincian transkrip KOTA/MKU/
+  wajib-pilihan pada lima profil Eligible merupakan fixture simulasi, bukan data resmi.

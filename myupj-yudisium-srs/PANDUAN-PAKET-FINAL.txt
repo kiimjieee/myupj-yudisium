@@ -1,0 +1,57 @@
+PAKET FINAL — MYUPJ YUDISIUM PROTOTYPE
+Tanggal paket: 1 Desember 2026
+
+ISI DAN PEMBARUAN
+- Source Laravel 12 dan konfigurasi project.
+- Koreksi pembatasan kewenangan berdasarkan role aktif.
+- Aturan pemeriksaan akademik diselaraskan dengan konfigurasi program.
+- Klarifikasi KRS historis manual dengan referensi dan jejak pemeriksa.
+- Perhitungan persyaratan multi-file disamakan di ringkasan dan detail.
+- Penguncian/transaksi untuk mengurangi perubahan status yang saling menimpa.
+- Rate limit login.
+- Background foto gedung aktif melalui public/css/campus-background.css.
+- Unit test untuk middleware role, aturan akademik, dan KRS historis.
+
+CARA MEMASANG KE PROJECT YANG SUDAH BERJALAN
+1. Salin folder project lokal sebagai backup dan export database melalui phpMyAdmin.
+2. Pastikan server Laravel dihentikan (Ctrl+C).
+3. Ekstrak isi ZIP ini ke folder project yang sama, contoh:
+   C:\xampp\htdocs\myupj-yudisium-srs
+   Pilih Merge/Replace. Jangan hapus folder project terlebih dahulu.
+4. Pertahankan file .env lokal yang sudah ada. ZIP final ini sengaja tidak berisi .env.
+5. Pertahankan folder vendor, storage/app/private, dan file upload lokal yang sudah ada.
+6. Di terminal pada folder project, jalankan:
+   php artisan optimize:clear
+   php artisan route:list --except-vendor
+7. Jalankan kembali aplikasi dengan run_windows.bat atau php artisan serve.
+8. Uji dashboard menggunakan beberapa role, terutama akses Tim ICT, pemeriksaan akademik,
+   klarifikasi KRS, dokumen multi-file, dan background gedung.
+
+PENTING UNTUK PROJECT YANG SUDAH BERISI DATA
+- Paket ini tidak menyertakan .env, vendor, file upload privat, session, cache, log,
+  maupun CSV akun/mahasiswa dari ZIP sumber.
+- Karena ini pembaruan project yang sudah berjalan, jangan jalankan setup_windows.bat.
+- Jangan jalankan migrate:fresh, db:seed, atau migrate --seed pada database yang berisi data.
+- Patch kualitas ini tidak memerlukan migration baru. Database lokal tidak direset.
+- File .env dan vendor lokal yang sudah ada akan tetap diperlukan saat menjalankan aplikasi.
+
+INSTALASI BARU (DATABASE PROTOTYPE KOSONG)
+- Baca README.md dan INSTALLASI-XAMPP.txt.
+- Salin .env.example menjadi .env dan atur koneksi database.
+- Jalankan composer install, buat APP_KEY, lalu siapkan database prototype baru.
+- Setup_windows.bat menjalankan migrate --seed. Gunakan hanya untuk database baru/kosong,
+  bukan database project lama yang ingin dipertahankan.
+
+KEAMANAN DAN DATA
+- Jangan membagikan .env, CSV akun, CSV data mahasiswa, atau dokumen unggahan mahasiswa.
+- File upload privat, session, log, dan cache sengaja tidak dimasukkan agar ZIP ringan
+  dan tidak menyebarkan data pribadi. Saat digabungkan di atas project yang sudah ada,
+  file lokal tersebut tidak dihapus oleh proses ekstraksi biasa.
+- Password demo prototype tidak layak dipakai di server produksi.
+
+BATAS SISTEM
+- Belum ada integrasi langsung ke MyUPJ, SIAKAD, SSO, atau billing/keuangan resmi.
+- Pemeriksaan sumber eksternal tetap dilakukan manual dan harus mencatat referensi,
+  petugas, waktu, serta hasil pemeriksaan.
+- Unit test tersedia di tests/. Untuk menjalankannya diperlukan dependency Composer
+  dan ekstensi PHP yang sesuai; lihat composer.json dan phpunit.xml.

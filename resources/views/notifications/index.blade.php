@@ -1,0 +1,6 @@
+@extends('layouts.app')
+@section('title','Notifikasi')
+@section('content')
+<div class="page-heading"><div><div class="eyebrow">PEMBERITAHUAN SISTEM</div><h1>Notifikasi</h1><p class="muted">Pemberitahuan saat dokumen atau status pendaftaran berubah.</p></div></div>
+<section class="glass-card">@if($notifications->isEmpty())<div class="empty-state"><strong>Belum ada notifikasi.</strong><p>Pemberitahuan baru akan muncul saat ada pendaftaran atau hasil verifikasi.</p></div>@else<div class="application-list">@foreach($notifications as $notification)<article class="application-list-item"><div class="application-list-main"><span class="application-period-icon">{{ $notification->read_at ? '✓' : '•' }}</span><div><strong>{{ $notification->message }}</strong><small>{{ $notification->sent_at?->format('d M Y H:i') }} · {{ $notification->read_at ? 'Sudah dibaca' : 'Belum dibaca' }}</small></div></div><div class="application-list-meta"><form method="POST" action="{{ route('notifications.read',$notification) }}">@csrf<button type="submit" class="button button-light button-small">{{ $notification->application_id ? 'Buka detail' : 'Tandai dibaca' }}</button></form></div></article>@endforeach</div><div class="pagination">{{ $notifications->links() }}</div>@endif</section>
+@endsection

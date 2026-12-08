@@ -1,0 +1,36 @@
+AKUN LOGIN MYUPJ YUDISIUM — DATA DEMO SINTETIS
+
+Password seluruh akun demo: password
+CATATAN: akun dan data ini hanya untuk pengujian lokal, bukan akun/riwayat resmi kampus.
+
+TIM ICT
+- tim_ict
+
+MAHASISWA ELIGIBLE DEMO
+- DEMO-ARS-001 — Mahasiswa Demo ARS 001 (Arsitektur)
+- DEMO-DKV-001 — Mahasiswa Demo DKV 001 (Desain Komunikasi Visual)
+- DEMO-INF-001 — Mahasiswa Demo INF 001 (Informatika)
+- DEMO-SIF-COHORT-001 — Mahasiswa Demo SIF 001 (Sistem Informasi)
+- DEMO-TSP-001 — Mahasiswa Demo TSP 001 (Teknik Sipil)
+
+KAPRODI
+- kaprodi_ars, kaprodi_dkv, kaprodi_dp, kaprodi_inf, dosen_cahyono_budy_santoso, kaprodi_tsp, kaprodi_ppar
+
+SEKPRODI
+- sekprodi_ars, sekprodi_dkv, sekprodi_dp, sekprodi_inf, sekprodi_sif, sekprodi_tsp, sekprodi_ppar
+
+ADMIN BIRO / UNIT AKTIF
+- admin_keuangan
+- admin_biro_pendidikan
+- admin_umum
+
+DOSEN PA DEMO
+- Username dibentuk dari nama pembimbing sintetis, dengan format dosen_pembimbing_akademik_<program>_<nomor>.
+
+MAHASISWA DEMO TAMBAHAN (SEEDER OPSIONAL)
+- DEMO-SIF-001 — Mahasiswa Demo Sistem Informasi (dibuat oleh AddEligibleSistemInformasiDemoStudentSeeder bila dijalankan)
+
+FAKULTAS / DEKAN
+- fakultas_dekan
+
+Gunakan akun ini hanya di database prototype lokal. Ganti password dan kredensial sebelum lingkungan selain demo.

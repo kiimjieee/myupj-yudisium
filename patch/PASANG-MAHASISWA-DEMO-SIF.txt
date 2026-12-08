@@ -1,0 +1,33 @@
+PATCH MAHASISWA DEMO ELIGIBLE - SISTEM INFORMASI
+
+Kegunaan:
+Menambahkan satu akun mahasiswa FIKTIF untuk pengujian unggah dokumen POB dan sertifikat serta alur verifikasi. Nilai akademik yang dipasang adalah fixture simulasi, bukan data transkrip resmi.
+
+Persyaratan:
+- Pasang pada project MyUPJ yang sudah menjalankan migration dan seeder utama.
+- Program SIF (Sistem Informasi) dan aturan persyaratan aktif sudah tersedia.
+- Pastikan backup database terlebih dahulu.
+
+Cara pasang:
+1. Ekstrak ZIP ke folder root project Laravel, misalnya:
+   C:\xampp\htdocs\myupj-yudisium-srs
+2. Pilih Replace jika diminta (patch hanya menambah seeder dan file petunjuk).
+3. Buka PowerShell pada folder project lalu jalankan:
+   php artisan db:seed --class="Database\Seeders\AddEligibleSistemInformasiDemoStudentSeeder"
+4. Login sebagai mahasiswa menggunakan akun di bawah.
+
+AKUN TESTING:
+Nama     : Mahasiswa Demo Sistem Informasi
+NIM      : DEMO-SIF-001
+Username : DEMO-SIF-001
+Password : password
+Program  : Sistem Informasi (SIF)
+SKS      : 146 (simulasi)
+IPK      : 3.50 (simulasi)
+Status   : Eligible simulasi; belum mengunggah POB dan sertifikat.
+
+Catatan:
+- Akun ini sengaja fiktif dan harus digunakan hanya pada prototype lokal.
+- KOTA 5 rumpun/20 SKS, MKU, wajib pilihan, dan pilihan adalah fixture demo.
+- Seeder idempotent: dapat dijalankan ulang tanpa membuat akun atau pengajuan duplikat.
+- Tidak menjalankan migrate:fresh dan tidak menghapus mahasiswa lain.

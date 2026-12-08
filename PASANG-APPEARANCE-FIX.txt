@@ -1,0 +1,31 @@
+MYUPJ - PERBAIKAN BACKGROUND DAN LANGKAH PENDAFTARAN
+
+Tujuan:
+- Memulihkan foto gedung kampus sebagai background seluruh halaman setelah login.
+- Mempertahankan background di layout aplikasi dan portal pemilihan role.
+- Membuat panel Langkah Pendaftaran lebih lembut, tidak kaku, dengan stepper vertikal,
+  nomor tahap yang konsisten, dan penanda tahap aktif/selesai.
+- Tidak mengubah login, ganti password, route, hak akses, migration, atau database.
+
+Cara pasang:
+1. Backup dua file layout:
+   resources/views/layouts/app.blade.php
+   resources/views/gate/layout.blade.php
+2. Ekstrak seluruh isi ZIP ke root project:
+   C:\xampp\htdocs\myupj-yudisium-srs
+   Pilih Merge jika diminta.
+3. Buka PowerShell/terminal VS Code pada root project (folder yang berisi artisan).
+4. Jalankan:
+   powershell -NoProfile -ExecutionPolicy Bypass -File .\scripts\pasang-appearance-fix.ps1
+5. Jalankan:
+   php artisan optimize:clear
+6. Refresh browser dengan Ctrl+F5.
+
+Script hanya menambahkan satu link CSS di akhir <head> kedua layout. Script tidak menyalin
+file ke dirinya sendiri dan aman dijalankan ulang.
+
+Jika background tidak tampil, pastikan file berikut ada:
+public\images\background-gedung-upj.jpg
+public\css\myupj-appearance-tune.css
+
+Tidak perlu migration, seeder, atau reset database.

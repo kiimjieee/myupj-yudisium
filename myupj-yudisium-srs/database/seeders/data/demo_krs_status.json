@@ -1,0 +1,569 @@
+[
+  {
+    "no": 1,
+    "name": "Mahasiswa Demo ARS 001",
+    "nim": "DEMO-ARS-001",
+    "program_code": "ARS",
+    "status_krs": "Sudah",
+    "advisor_name": "Pembimbing Akademik ARS 01",
+    "note": "DATA SIMULASI - bukan catatan akademik resmi"
+  },
+  {
+    "no": 2,
+    "name": "Mahasiswa Demo ARS 002",
+    "nim": "DEMO-ARS-002",
+    "program_code": "ARS",
+    "status_krs": "Belum",
+    "advisor_name": "Pembimbing Akademik ARS 01",
+    "note": "DATA SIMULASI - bukan catatan akademik resmi"
+  },
+  {
+    "no": 3,
+    "name": "Mahasiswa Demo ARS 003",
+    "nim": "DEMO-ARS-003",
+    "program_code": "ARS",
+    "status_krs": "Sudah",
+    "advisor_name": "Pembimbing Akademik ARS 01",
+    "note": "DATA SIMULASI - bukan catatan akademik resmi"
+  },
+  {
+    "no": 4,
+    "name": "Mahasiswa Demo ARS 004",
+    "nim": "DEMO-ARS-004",
+    "program_code": "ARS",
+    "status_krs": "Belum",
+    "advisor_name": "Pembimbing Akademik ARS 01",
+    "note": "DATA SIMULASI - bukan catatan akademik resmi"
+  },
+  {
+    "no": 5,
+    "name": "Mahasiswa Demo ARS 005",
+    "nim": "DEMO-ARS-005",
+    "program_code": "ARS",
+    "status_krs": "Belum",
+    "advisor_name": "Pembimbing Akademik ARS 01",
+    "note": "DATA SIMULASI - bukan catatan akademik resmi"
+  },
+  {
+    "no": 6,
+    "name": "Mahasiswa Demo ARS 006",
+    "nim": "DEMO-ARS-006",
+    "program_code": "ARS",
+    "status_krs": "Sudah",
+    "advisor_name": "Pembimbing Akademik ARS 02",
+    "note": "DATA SIMULASI - bukan catatan akademik resmi"
+  },
+  {
+    "no": 7,
+    "name": "Mahasiswa Demo ARS 007",
+    "nim": "DEMO-ARS-007",
+    "program_code": "ARS",
+    "status_krs": "Drop Out",
+    "advisor_name": "Pembimbing Akademik ARS 02",
+    "note": "DATA SIMULASI - bukan catatan akademik resmi"
+  },
+  {
+    "no": 8,
+    "name": "Mahasiswa Demo ARS 008",
+    "nim": "DEMO-ARS-008",
+    "program_code": "ARS",
+    "status_krs": "Belum",
+    "advisor_name": "Pembimbing Akademik ARS 02",
+    "note": "DATA SIMULASI - bukan catatan akademik resmi"
+  },
+  {
+    "no": 9,
+    "name": "Mahasiswa Demo ARS 009",
+    "nim": "DEMO-ARS-009",
+    "program_code": "ARS",
+    "status_krs": "Sudah",
+    "advisor_name": "Pembimbing Akademik ARS 02",
+    "note": "DATA SIMULASI - bukan catatan akademik resmi"
+  },
+  {
+    "no": 10,
+    "name": "Mahasiswa Demo ARS 010",
+    "nim": "DEMO-ARS-010",
+    "program_code": "ARS",
+    "status_krs": "Belum",
+    "advisor_name": "Pembimbing Akademik ARS 02",
+    "note": "DATA SIMULASI - bukan catatan akademik resmi"
+  },
+  {
+    "no": 1,
+    "name": "Mahasiswa Demo DKV 001",
+    "nim": "DEMO-DKV-001",
+    "program_code": "DKV",
+    "status_krs": "Sudah",
+    "advisor_name": "Pembimbing Akademik DKV 01",
+    "note": "DATA SIMULASI - bukan catatan akademik resmi"
+  },
+  {
+    "no": 2,
+    "name": "Mahasiswa Demo DKV 002",
+    "nim": "DEMO-DKV-002",
+    "program_code": "DKV",
+    "status_krs": "Belum",
+    "advisor_name": "Pembimbing Akademik DKV 01",
+    "note": "DATA SIMULASI - bukan catatan akademik resmi"
+  },
+  {
+    "no": 3,
+    "name": "Mahasiswa Demo DKV 003",
+    "nim": "DEMO-DKV-003",
+    "program_code": "DKV",
+    "status_krs": "Sudah",
+    "advisor_name": "Pembimbing Akademik DKV 01",
+    "note": "DATA SIMULASI - bukan catatan akademik resmi"
+  },
+  {
+    "no": 4,
+    "name": "Mahasiswa Demo DKV 004",
+    "nim": "DEMO-DKV-004",
+    "program_code": "DKV",
+    "status_krs": "Belum",
+    "advisor_name": "Pembimbing Akademik DKV 01",
+    "note": "DATA SIMULASI - bukan catatan akademik resmi"
+  },
+  {
+    "no": 5,
+    "name": "Mahasiswa Demo DKV 005",
+    "nim": "DEMO-DKV-005",
+    "program_code": "DKV",
+    "status_krs": "Belum",
+    "advisor_name": "Pembimbing Akademik DKV 01",
+    "note": "DATA SIMULASI - bukan catatan akademik resmi"
+  },
+  {
+    "no": 6,
+    "name": "Mahasiswa Demo DKV 006",
+    "nim": "DEMO-DKV-006",
+    "program_code": "DKV",
+    "status_krs": "Sudah",
+    "advisor_name": "Pembimbing Akademik DKV 02",
+    "note": "DATA SIMULASI - bukan catatan akademik resmi"
+  },
+  {
+    "no": 7,
+    "name": "Mahasiswa Demo DKV 007",
+    "nim": "DEMO-DKV-007",
+    "program_code": "DKV",
+    "status_krs": "Drop Out",
+    "advisor_name": "Pembimbing Akademik DKV 02",
+    "note": "DATA SIMULASI - bukan catatan akademik resmi"
+  },
+  {
+    "no": 8,
+    "name": "Mahasiswa Demo DKV 008",
+    "nim": "DEMO-DKV-008",
+    "program_code": "DKV",
+    "status_krs": "Belum",
+    "advisor_name": "Pembimbing Akademik DKV 02",
+    "note": "DATA SIMULASI - bukan catatan akademik resmi"
+  },
+  {
+    "no": 9,
+    "name": "Mahasiswa Demo DKV 009",
+    "nim": "DEMO-DKV-009",
+    "program_code": "DKV",
+    "status_krs": "Sudah",
+    "advisor_name": "Pembimbing Akademik DKV 02",
+    "note": "DATA SIMULASI - bukan catatan akademik resmi"
+  },
+  {
+    "no": 10,
+    "name": "Mahasiswa Demo DKV 010",
+    "nim": "DEMO-DKV-010",
+    "program_code": "DKV",
+    "status_krs": "Belum",
+    "advisor_name": "Pembimbing Akademik DKV 02",
+    "note": "DATA SIMULASI - bukan catatan akademik resmi"
+  },
+  {
+    "no": 1,
+    "name": "Mahasiswa Demo DP 001",
+    "nim": "DEMO-DP-001",
+    "program_code": "DP",
+    "status_krs": "Belum",
+    "advisor_name": "Pembimbing Akademik DP 01",
+    "note": "DATA SIMULASI - bukan catatan akademik resmi"
+  },
+  {
+    "no": 2,
+    "name": "Mahasiswa Demo DP 002",
+    "nim": "DEMO-DP-002",
+    "program_code": "DP",
+    "status_krs": "Belum",
+    "advisor_name": "Pembimbing Akademik DP 01",
+    "note": "DATA SIMULASI - bukan catatan akademik resmi"
+  },
+  {
+    "no": 3,
+    "name": "Mahasiswa Demo DP 003",
+    "nim": "DEMO-DP-003",
+    "program_code": "DP",
+    "status_krs": "Sudah",
+    "advisor_name": "Pembimbing Akademik DP 01",
+    "note": "DATA SIMULASI - bukan catatan akademik resmi"
+  },
+  {
+    "no": 4,
+    "name": "Mahasiswa Demo DP 004",
+    "nim": "DEMO-DP-004",
+    "program_code": "DP",
+    "status_krs": "Belum",
+    "advisor_name": "Pembimbing Akademik DP 01",
+    "note": "DATA SIMULASI - bukan catatan akademik resmi"
+  },
+  {
+    "no": 5,
+    "name": "Mahasiswa Demo DP 005",
+    "nim": "DEMO-DP-005",
+    "program_code": "DP",
+    "status_krs": "Belum",
+    "advisor_name": "Pembimbing Akademik DP 01",
+    "note": "DATA SIMULASI - bukan catatan akademik resmi"
+  },
+  {
+    "no": 6,
+    "name": "Mahasiswa Demo DP 006",
+    "nim": "DEMO-DP-006",
+    "program_code": "DP",
+    "status_krs": "Sudah",
+    "advisor_name": "Pembimbing Akademik DP 02",
+    "note": "DATA SIMULASI - bukan catatan akademik resmi"
+  },
+  {
+    "no": 7,
+    "name": "Mahasiswa Demo DP 007",
+    "nim": "DEMO-DP-007",
+    "program_code": "DP",
+    "status_krs": "Drop Out",
+    "advisor_name": "Pembimbing Akademik DP 02",
+    "note": "DATA SIMULASI - bukan catatan akademik resmi"
+  },
+  {
+    "no": 8,
+    "name": "Mahasiswa Demo DP 008",
+    "nim": "DEMO-DP-008",
+    "program_code": "DP",
+    "status_krs": "Belum",
+    "advisor_name": "Pembimbing Akademik DP 02",
+    "note": "DATA SIMULASI - bukan catatan akademik resmi"
+  },
+  {
+    "no": 9,
+    "name": "Mahasiswa Demo DP 009",
+    "nim": "DEMO-DP-009",
+    "program_code": "DP",
+    "status_krs": "Sudah",
+    "advisor_name": "Pembimbing Akademik DP 02",
+    "note": "DATA SIMULASI - bukan catatan akademik resmi"
+  },
+  {
+    "no": 10,
+    "name": "Mahasiswa Demo DP 010",
+    "nim": "DEMO-DP-010",
+    "program_code": "DP",
+    "status_krs": "Belum",
+    "advisor_name": "Pembimbing Akademik DP 02",
+    "note": "DATA SIMULASI - bukan catatan akademik resmi"
+  },
+  {
+    "no": 1,
+    "name": "Mahasiswa Demo INF 001",
+    "nim": "DEMO-INF-001",
+    "program_code": "INF",
+    "status_krs": "Sudah",
+    "advisor_name": "Pembimbing Akademik INF 01",
+    "note": "DATA SIMULASI - bukan catatan akademik resmi"
+  },
+  {
+    "no": 2,
+    "name": "Mahasiswa Demo INF 002",
+    "nim": "DEMO-INF-002",
+    "program_code": "INF",
+    "status_krs": "Belum",
+    "advisor_name": "Pembimbing Akademik INF 01",
+    "note": "DATA SIMULASI - bukan catatan akademik resmi"
+  },
+  {
+    "no": 3,
+    "name": "Mahasiswa Demo INF 003",
+    "nim": "DEMO-INF-003",
+    "program_code": "INF",
+    "status_krs": "Sudah",
+    "advisor_name": "Pembimbing Akademik INF 01",
+    "note": "DATA SIMULASI - bukan catatan akademik resmi"
+  },
+  {
+    "no": 4,
+    "name": "Mahasiswa Demo INF 004",
+    "nim": "DEMO-INF-004",
+    "program_code": "INF",
+    "status_krs": "Belum",
+    "advisor_name": "Pembimbing Akademik INF 01",
+    "note": "DATA SIMULASI - bukan catatan akademik resmi"
+  },
+  {
+    "no": 5,
+    "name": "Mahasiswa Demo INF 005",
+    "nim": "DEMO-INF-005",
+    "program_code": "INF",
+    "status_krs": "Belum",
+    "advisor_name": "Pembimbing Akademik INF 01",
+    "note": "DATA SIMULASI - bukan catatan akademik resmi"
+  },
+  {
+    "no": 6,
+    "name": "Mahasiswa Demo INF 006",
+    "nim": "DEMO-INF-006",
+    "program_code": "INF",
+    "status_krs": "Sudah",
+    "advisor_name": "Pembimbing Akademik INF 02",
+    "note": "DATA SIMULASI - bukan catatan akademik resmi"
+  },
+  {
+    "no": 7,
+    "name": "Mahasiswa Demo INF 007",
+    "nim": "DEMO-INF-007",
+    "program_code": "INF",
+    "status_krs": "Drop Out",
+    "advisor_name": "Pembimbing Akademik INF 02",
+    "note": "DATA SIMULASI - bukan catatan akademik resmi"
+  },
+  {
+    "no": 8,
+    "name": "Mahasiswa Demo INF 008",
+    "nim": "DEMO-INF-008",
+    "program_code": "INF",
+    "status_krs": "Belum",
+    "advisor_name": "Pembimbing Akademik INF 02",
+    "note": "DATA SIMULASI - bukan catatan akademik resmi"
+  },
+  {
+    "no": 9,
+    "name": "Mahasiswa Demo INF 009",
+    "nim": "DEMO-INF-009",
+    "program_code": "INF",
+    "status_krs": "Sudah",
+    "advisor_name": "Pembimbing Akademik INF 02",
+    "note": "DATA SIMULASI - bukan catatan akademik resmi"
+  },
+  {
+    "no": 10,
+    "name": "Mahasiswa Demo INF 010",
+    "nim": "DEMO-INF-010",
+    "program_code": "INF",
+    "status_krs": "Belum",
+    "advisor_name": "Pembimbing Akademik INF 02",
+    "note": "DATA SIMULASI - bukan catatan akademik resmi"
+  },
+  {
+    "no": 1,
+    "name": "Mahasiswa Demo SIF 001",
+    "nim": "DEMO-SIF-COHORT-001",
+    "program_code": "SIF",
+    "status_krs": "Sudah",
+    "advisor_name": "Pembimbing Akademik SIF 01",
+    "note": "DATA SIMULASI - bukan catatan akademik resmi"
+  },
+  {
+    "no": 2,
+    "name": "Mahasiswa Demo SIF 002",
+    "nim": "DEMO-SIF-002",
+    "program_code": "SIF",
+    "status_krs": "Belum",
+    "advisor_name": "Pembimbing Akademik SIF 01",
+    "note": "DATA SIMULASI - bukan catatan akademik resmi"
+  },
+  {
+    "no": 3,
+    "name": "Mahasiswa Demo SIF 003",
+    "nim": "DEMO-SIF-003",
+    "program_code": "SIF",
+    "status_krs": "Sudah",
+    "advisor_name": "Pembimbing Akademik SIF 01",
+    "note": "DATA SIMULASI - bukan catatan akademik resmi"
+  },
+  {
+    "no": 4,
+    "name": "Mahasiswa Demo SIF 004",
+    "nim": "DEMO-SIF-004",
+    "program_code": "SIF",
+    "status_krs": "Belum",
+    "advisor_name": "Pembimbing Akademik SIF 01",
+    "note": "DATA SIMULASI - bukan catatan akademik resmi"
+  },
+  {
+    "no": 5,
+    "name": "Mahasiswa Demo SIF 005",
+    "nim": "DEMO-SIF-005",
+    "program_code": "SIF",
+    "status_krs": "Belum",
+    "advisor_name": "Pembimbing Akademik SIF 01",
+    "note": "DATA SIMULASI - bukan catatan akademik resmi"
+  },
+  {
+    "no": 6,
+    "name": "Mahasiswa Demo SIF 006",
+    "nim": "DEMO-SIF-006",
+    "program_code": "SIF",
+    "status_krs": "Sudah",
+    "advisor_name": "Pembimbing Akademik SIF 02",
+    "note": "DATA SIMULASI - bukan catatan akademik resmi"
+  },
+  {
+    "no": 7,
+    "name": "Mahasiswa Demo SIF 007",
+    "nim": "DEMO-SIF-007",
+    "program_code": "SIF",
+    "status_krs": "Drop Out",
+    "advisor_name": "Pembimbing Akademik SIF 02",
+    "note": "DATA SIMULASI - bukan catatan akademik resmi"
+  },
+  {
+    "no": 8,
+    "name": "Mahasiswa Demo SIF 008",
+    "nim": "DEMO-SIF-008",
+    "program_code": "SIF",
+    "status_krs": "Belum",
+    "advisor_name": "Pembimbing Akademik SIF 02",
+    "note": "DATA SIMULASI - bukan catatan akademik resmi"
+  },
+  {
+    "no": 9,
+    "name": "Mahasiswa Demo SIF 009",
+    "nim": "DEMO-SIF-009",
+    "program_code": "SIF",
+    "status_krs": "Sudah",
+    "advisor_name": "Pembimbing Akademik SIF 02",
+    "note": "DATA SIMULASI - bukan catatan akademik resmi"
+  },
+  {
+    "no": 10,
+    "name": "Mahasiswa Demo SIF 010",
+    "nim": "DEMO-SIF-010",
+    "program_code": "SIF",
+    "status_krs": "Belum",
+    "advisor_name": "Pembimbing Akademik SIF 02",
+    "note": "DATA SIMULASI - bukan catatan akademik resmi"
+  },
+  {
+    "no": 1,
+    "name": "Mahasiswa Demo TSP 001",
+    "nim": "DEMO-TSP-001",
+    "program_code": "TSP",
+    "status_krs": "Sudah",
+    "advisor_name": "Pembimbing Akademik TSP 01",
+    "note": "DATA SIMULASI - bukan catatan akademik resmi"
+  },
+  {
+    "no": 2,
+    "name": "Mahasiswa Demo TSP 002",
+    "nim": "DEMO-TSP-002",
+    "program_code": "TSP",
+    "status_krs": "Belum",
+    "advisor_name": "Pembimbing Akademik TSP 01",
+    "note": "DATA SIMULASI - bukan catatan akademik resmi"
+  },
+  {
+    "no": 3,
+    "name": "Mahasiswa Demo TSP 003",
+    "nim": "DEMO-TSP-003",
+    "program_code": "TSP",
+    "status_krs": "Sudah",
+    "advisor_name": "Pembimbing Akademik TSP 01",
+    "note": "DATA SIMULASI - bukan catatan akademik resmi"
+  },
+  {
+    "no": 4,
+    "name": "Mahasiswa Demo TSP 004",
+    "nim": "DEMO-TSP-004",
+    "program_code": "TSP",
+    "status_krs": "Belum",
+    "advisor_name": "Pembimbing Akademik TSP 01",
+    "note": "DATA SIMULASI - bukan catatan akademik resmi"
+  },
+  {
+    "no": 5,
+    "name": "Mahasiswa Demo TSP 005",
+    "nim": "DEMO-TSP-005",
+    "program_code": "TSP",
+    "status_krs": "Belum",
+    "advisor_name": "Pembimbing Akademik TSP 01",
+    "note": "DATA SIMULASI - bukan catatan akademik resmi"
+  },
+  {
+    "no": 6,
+    "name": "Mahasiswa Demo TSP 006",
+    "nim": "DEMO-TSP-006",
+    "program_code": "TSP",
+    "status_krs": "Sudah",
+    "advisor_name": "Pembimbing Akademik TSP 02",
+    "note": "DATA SIMULASI - bukan catatan akademik resmi"
+  },
+  {
+    "no": 7,
+    "name": "Mahasiswa Demo TSP 007",
+    "nim": "DEMO-TSP-007",
+    "program_code": "TSP",
+    "status_krs": "Drop Out",
+    "advisor_name": "Pembimbing Akademik TSP 02",
+    "note": "DATA SIMULASI - bukan catatan akademik resmi"
+  },
+  {
+    "no": 8,
+    "name": "Mahasiswa Demo TSP 008",
+    "nim": "DEMO-TSP-008",
+    "program_code": "TSP",
+    "status_krs": "Belum",
+    "advisor_name": "Pembimbing Akademik TSP 02",
+    "note": "DATA SIMULASI - bukan catatan akademik resmi"
+  },
+  {
+    "no": 9,
+    "name": "Mahasiswa Demo TSP 009",
+    "nim": "DEMO-TSP-009",
+    "program_code": "TSP",
+    "status_krs": "Sudah",
+    "advisor_name": "Pembimbing Akademik TSP 02",
+    "note": "DATA SIMULASI - bukan catatan akademik resmi"
+  },
+  {
+    "no": 10,
+    "name": "Mahasiswa Demo TSP 010",
+    "nim": "DEMO-TSP-010",
+    "program_code": "TSP",
+    "status_krs": "Belum",
+    "advisor_name": "Pembimbing Akademik TSP 02",
+    "note": "DATA SIMULASI - bukan catatan akademik resmi"
+  },
+  {
+    "no": 1,
+    "name": "Mahasiswa Demo PPAR 001",
+    "nim": "DEMO-PPAR-001",
+    "program_code": "PPAR",
+    "status_krs": "Belum",
+    "advisor_name": "Pembimbing Akademik PPAR 01",
+    "note": "DATA SIMULASI - bukan catatan akademik resmi"
+  },
+  {
+    "no": 2,
+    "name": "Mahasiswa Demo PPAR 002",
+    "nim": "DEMO-PPAR-002",
+    "program_code": "PPAR",
+    "status_krs": "Belum",
+    "advisor_name": "Pembimbing Akademik PPAR 01",
+    "note": "DATA SIMULASI - bukan catatan akademik resmi"
+  },
+  {
+    "no": 3,
+    "name": "Mahasiswa Demo PPAR 003",
+    "nim": "DEMO-PPAR-003",
+    "program_code": "PPAR",
+    "status_krs": "Sudah",
+    "advisor_name": "Pembimbing Akademik PPAR 01",
+    "note": "DATA SIMULASI - bukan catatan akademik resmi"
+  }
+]

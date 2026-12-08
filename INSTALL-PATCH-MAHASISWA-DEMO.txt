@@ -1,0 +1,41 @@
+PATCH MAHASISWA DEMO SISTEM INFORMASI — FIX
+
+PENYEBAB ERROR SEBELUMNYA
+Perintah sebelumnya merujuk ke class AddEligibleSistemInformasiDemoStudentSeeder,
+tetapi file PHP seedernya tidak ikut dimasukkan ke ZIP patch sebelumnya.
+
+ISI PATCH
+- database/seeders/AddEligibleSistemInformasiDemoStudentSeeder.php
+- Membuat akun mahasiswa demo Sistem Informasi, kandidat Eligible, dan draft pengajuan.
+- Membuat checklist akademik simulasi serta dua dokumen yang belum diunggah.
+- Menautkan akun ke Dosen PA Sistem Informasi yang sudah ada, jika tersedia.
+- Aman dijalankan ulang: tidak menggandakan akun atau menghapus dokumen/keputusan yang sudah ada.
+
+CARA PASANG
+1. Hentikan server Laravel (Ctrl+C).
+2. Backup database melalui phpMyAdmin.
+3. Ekstrak isi ZIP langsung ke folder project Laravel:
+   C:\xampp\htdocs\myupj-yudisium-srs
+   Pastikan file berada di:
+   C:\xampp\htdocs\myupj-yudisium-srs\database\seeders\AddEligibleSistemInformasiDemoStudentSeeder.php
+4. Buka PowerShell di root project, yaitu folder yang berisi artisan dan composer.json.
+5. Jalankan:
+   composer dump-autoload
+   php artisan db:seed --class="Database\Seeders\AddEligibleSistemInformasiDemoStudentSeeder"
+6. Jika berhasil, terminal akan menampilkan username DEMO-SIF-001.
+7. Jalankan kembali server:
+   php artisan serve --host=127.0.0.1 --port=8001
+
+AKUN DEMO
+Username/NIM: DEMO-SIF-001
+Password: password
+Program Studi: Sistem Informasi
+SKS: 146 (SIMULASI)
+IPK: 3.50 (SIMULASI)
+Status: Eligible (SIMULASI)
+
+CATATAN
+- Ini akun dan nilai akademik fiktif untuk tes aplikasi, bukan data resmi UPJ.
+- Tidak perlu php artisan migrate jika project sudah selesai dipasang dan semua tabel sudah ada.
+- Jangan jalankan migrate:fresh atau DatabaseSeeder umum.
+- Seeder tidak menghapus unggahan dokumen yang sudah ada. Untuk tes awal, draft akan dibuat dan POB/sertifikat belum diunggah.

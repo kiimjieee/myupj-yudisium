@@ -1,0 +1,24 @@
+MYUPJ — UI POLISH / ICON REFINEMENT
+==================================
+
+Isi patch:
+- resources/views/components/ui-icon.blade.php: komponen ikon SVG lokal, tanpa CDN.
+- public/css/ui-polish.css: penyamaan warna, jarak, kartu, tombol, tabel, dan ukuran ikon.
+- resources/views/layouts/app.blade.php: ikon navigasi dan menu akun diseragamkan.
+- resources/views/gate/layout.blade.php dan gate/roles.blade.php: ikon halaman portal dan pemilih role diseragamkan.
+- resources/views/dashboard.blade.php: ikon akses cepat memakai ikon SVG.
+
+CARA PASANG
+1. Backup folder project.
+2. Ekstrak seluruh isi ZIP langsung ke C:\xampp\htdocs\myupj-yudisium-srs.
+3. Pilih Merge/Replace jika diminta.
+4. Buka PowerShell di root project dan jalankan:
+   php artisan view:clear
+   php artisan optimize:clear
+5. Refresh browser dengan Ctrl+F5.
+
+CATATAN
+- Tidak ada perubahan database, migration, seeder, route, atau aturan role.
+- Halaman login dan ganti password tidak diubah.
+- Ikon adalah SVG lokal sehingga tidak membutuhkan internet/CDN.
+- Tampilan tetap responsif untuk desktop dan mobile.

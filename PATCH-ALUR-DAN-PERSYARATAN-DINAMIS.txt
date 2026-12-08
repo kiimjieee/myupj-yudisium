@@ -1,0 +1,17 @@
+PATCH MYUPJ - PERBAIKAN ANTREAN DOSEN PA DAN PERSYARATAN DINAMIS
+
+1. Pengajuan mahasiswa sekarang masuk status dosen_pa_review jika mahasiswa memiliki advisor_user_id yang menunjuk akun aktif ber-role dosen_pa. Jika tidak, tahap Dosen PA dicatat skipped dan pengajuan langsung ke kaprodi_review.
+2. Persetujuan Dosen PA meneruskan ke kaprodi_review. Persetujuan Kaprodi meneruskan ke unit_review.
+3. Upload dokumen tidak otomatis mengirim pengajuan. Mahasiswa harus menekan tombol Kirim Pengajuan setelah dokumen wajib cukup. Tombol kini menjelaskan penerima tahap pertama.
+4. Tim ICT/Admin dapat menambah aturan dokumen dengan kode dokumen dinamis. Kolom Jumlah berkas wajib mendukung 1 sampai 20 file.
+5. Contoh Coursera: Jenis=Dokumen; Kunci unik=SIF-coursera; Nama=3 Sertifikat Coursera; Kode dokumen=coursera_certificate; Jumlah berkas wajib=3; Wajib=Ya; Aktif=Ya.
+6. Mahasiswa mengunggah tiga file Coursera sekaligus atau satu per satu. Sistem menghitung 0/3, 1/3, 2/3, 3/3. Pengajuan tidak dapat dikirim sebelum jumlah wajib lengkap. Jika satu file ditolak reviewer, mahasiswa mengganti file yang ditolak tanpa menghapus file lain yang valid.
+7. Aturan baru akan disinkronkan ke draft aplikasi yang sudah ada ketika halaman detail dibuka. Riwayat aturan dan berkas lama tetap disimpan.
+
+PEMASANGAN
+- Backup folder project dan database terlebih dahulu.
+- Ekstrak isi ZIP ke root C:\xampp\htdocs\myupj-yudisium-srs (pilih Replace).
+- Jalankan: php artisan view:clear
+- Jalankan: php artisan optimize:clear
+- Tidak ada migration baru dan tidak perlu seeder ulang.
+- Restart Laravel. Jangan gunakan migrate:fresh atau db:seed umum.

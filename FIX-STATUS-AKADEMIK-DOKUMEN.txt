@@ -1,0 +1,57 @@
+PERBAIKAN STATUS DOKUMEN VS STATUS AKADEMIK
+===========================================
+
+Target: C:\xampp\htdocs\myupj-yudisium-srs
+
+Masalah yang diperbaiki
+-----------------------
+1. Sebelumnya, saat keputusan verifikasi Prodi dikembalikan (return), sistem
+   menulis status belum_terpenuhi ke SEMUA aturan akademik (SKS, IPK, KOTA, MKU,
+   wajib pilihan, pilihan). Ini membuat penolakan dokumen terlihat seperti
+   penolakan seluruh syarat akademik.
+2. Saat mahasiswa mengirim ulang, sistem mengubah SEMUA dokumen aktif menjadi
+   pending, termasuk dokumen lain yang sebelumnya sudah disetujui.
+
+Perbaikan
+---------
+- Keputusan return/approve Prodi tidak lagi mengubah status aturan akademik.
+- Status akademik tetap bersumber dari data akademik / snapshot kandidat.
+- Penolakan dokumen hanya memperbarui fulfillment yang terkait dengan dokumen itu.
+- Saat mengirim ulang, dokumen lain yang sudah Valid tetap Valid. Dokumen baru
+  atau dokumen pengganti tetap menunggu pemeriksaan.
+- Seeder pemulihan opsional memulihkan baris akademik kandidat eligible_source
+  dari snapshot yang tersimpan. Baris dokumen tidak disentuh.
+
+Cara memasang
+-------------
+1. Hentikan server Laravel (Ctrl+C).
+2. Backup folder project dan database.
+3. Ekstrak seluruh isi ZIP langsung ke root project. Pilih Replace.
+4. Jalankan PowerShell:
+
+   cd C:\xampp\htdocs\myupj-yudisium-srs
+   php artisan view:clear
+   php artisan optimize:clear
+
+5. Untuk memperbaiki status akademik yang SUDAH telanjur berubah karena bug,
+   jalankan satu kali:
+
+   php artisan db:seed --class="Database\Seeders\RestoreAcademicFulfillmentsSeeder"
+
+   Seeder ini hanya memulihkan aturan akademik milik kandidat berstatus
+   eligible_source berdasarkan snapshot item-level yang tersimpan. Data yang
+   tidak memiliki snapshot item-level tidak diubah. Status dokumen POB/sertifikat
+   tidak disentuh.
+
+6. Jalankan kembali:
+
+   php artisan serve --host=127.0.0.1 --port=8000
+
+Catatan
+-------
+- Tidak perlu migration.
+- Jangan jalankan migrate:fresh atau DatabaseSeeder umum.
+- Jika project berjalan di port 8001, gunakan port tersebut pada perintah serve.
+- Hasil pemulihan dapat diperiksa di halaman detail pengajuan: status akademik
+  harus mengikuti snapshot sumber, sedangkan POB tetap Belum Valid sampai
+  mahasiswa mengunggah versi perbaikan dan Prodi menyetujuinya.

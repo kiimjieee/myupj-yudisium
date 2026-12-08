@@ -1,0 +1,34 @@
+FINALISASI MYUPJ YUDISIUM - PATCH LOGOUT & KEBERSIHAN PROYEK
+
+PATCH INI:
+- Mengakhiri guard login dan menginvalidasi session saat logout.
+- Menambahkan header no-store/no-cache pada respons web.
+- Memaksa browser melakukan request ulang ketika halaman privat dipulihkan melalui tombol Back/Forward.
+- Menambahkan panduan finalisasi dan checklist pengujian.
+- Tidak mengubah migration, tabel, seeder, atau data database.
+
+CARA PASANG PADA PROYEK YANG SUDAH BERJALAN:
+1. Backup folder proyek dan export database dari phpMyAdmin.
+2. Hentikan server Laravel (Ctrl+C).
+3. Ekstrak isi ZIP patch langsung ke root proyek yang berisi artisan dan composer.json.
+4. Pilih Replace jika diminta.
+5. Buka PowerShell pada root proyek dan jalankan:
+
+   php artisan optimize:clear
+   php artisan route:list --except-vendor
+   php artisan serve --host=127.0.0.1 --port=8001
+
+6. Buka http://127.0.0.1:8001 dan tekan Ctrl+F5.
+7. Login, buka dashboard, klik Keluar, lalu tekan Back. Halaman privat harus meminta request ulang dan diarahkan ke login.
+8. Coba akses /dashboard atau /admin/pengguna secara langsung setelah logout; harus diarahkan ke login.
+
+TIDAK PERLU:
+- Tidak perlu php artisan migrate.
+- Tidak perlu php artisan db:seed.
+- Jangan jalankan migrate:fresh.
+- Jangan mengganti .env atau vendor.
+
+PAKET FULL SOURCE:
+- File .env lokal sengaja tidak disertakan. Gunakan .env milik proyek lokal atau salin .env.example menjadi .env untuk instalasi baru.
+- Folder vendor tidak disertakan; jalankan composer install jika melakukan instalasi baru.
+- Session, log, compiled view, dan cache runtime tidak disertakan.

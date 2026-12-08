@@ -1,0 +1,506 @@
+[
+  {
+    "no": 1,
+    "name": "Daffa Hanif Setiawan",
+    "nim": "2019101063",
+    "program_code": "ARS",
+    "status_krs": "Belum",
+    "advisor_name": "Ar. Sultan Yazid, S.Ars., M.Ars. IAI.",
+    "note": null
+  },
+  {
+    "no": 2,
+    "name": "Mohamad Rendy Fauzhan Fadillah",
+    "nim": "2019101017",
+    "program_code": "ARS",
+    "status_krs": "Sudah",
+    "advisor_name": "Ratna Safitri, S.T., M.Ars.",
+    "note": null
+  },
+  {
+    "no": 3,
+    "name": "Bagus Prasodjo",
+    "nim": "2020101040",
+    "program_code": "ARS",
+    "status_krs": "Sudah",
+    "advisor_name": "Ar. Sultan Yazid, S.Ars., M.Ars. IAI.",
+    "note": null
+  },
+  {
+    "no": 4,
+    "name": "Muhammad Fathur Rahman",
+    "nim": "2019061028",
+    "program_code": "DKV",
+    "status_krs": "Sudah",
+    "advisor_name": "Tommi, S.Ds, M.Ds",
+    "note": null
+  },
+  {
+    "no": 5,
+    "name": "Lemuel Giovanni Nathaniel",
+    "nim": "2021067001",
+    "program_code": "DKV",
+    "status_krs": "Sudah",
+    "advisor_name": "Desi Dwi Kristanto, S.Ds., M.Ds,",
+    "note": null
+  },
+  {
+    "no": 6,
+    "name": "Ahmad Firdaus Ilhamsyah",
+    "nim": "2021061074",
+    "program_code": "DKV",
+    "status_krs": "Sudah",
+    "advisor_name": "Ratno Suprapto, S.Sn, M.Ds",
+    "note": null
+  },
+  {
+    "no": 7,
+    "name": "Achmad Al Hafiz",
+    "nim": "2021061024",
+    "program_code": "DKV",
+    "status_krs": "Sudah",
+    "advisor_name": "Tommi, S.Ds, M.Ds",
+    "note": null
+  },
+  {
+    "no": 8,
+    "name": "Muhammad Ega Fathoni",
+    "nim": "2021061069",
+    "program_code": "DKV",
+    "status_krs": "Sudah",
+    "advisor_name": "Ratno Suprapto, S.Sn, M.Ds",
+    "note": null
+  },
+  {
+    "no": 9,
+    "name": "Syawaludin Fazri",
+    "nim": "2020071004",
+    "program_code": "INF",
+    "status_krs": "Sudah",
+    "advisor_name": "Mohammad Nasucha, ST., M.Sc., Ph.D.",
+    "note": null
+  },
+  {
+    "no": 10,
+    "name": "Anandika Bintang Samudera",
+    "nim": "2021071018",
+    "program_code": "INF",
+    "status_krs": "Belum",
+    "advisor_name": "Lathifah Alfat, S.T., M.T.",
+    "note": null
+  },
+  {
+    "no": 11,
+    "name": "Nur Surya Maresa",
+    "nim": "2021071049",
+    "program_code": "INF",
+    "status_krs": "Sudah",
+    "advisor_name": "Dr. Ida Nurhaida, S.T., M.T.",
+    "note": null
+  },
+  {
+    "no": 12,
+    "name": "Yudha Pranata",
+    "nim": "2021071053",
+    "program_code": "INF",
+    "status_krs": "Sudah",
+    "advisor_name": "Dr. Ida Nurhaida, S.T., M.T.",
+    "note": null
+  },
+  {
+    "no": 13,
+    "name": "Aditya Arif Pratama Purbantoro",
+    "nim": "2020091041",
+    "program_code": "TSP",
+    "status_krs": "Sudah",
+    "advisor_name": "Prof., Ir., Dr.-Ing. Harianto Hardjasaputra",
+    "note": null
+  },
+  {
+    "no": 14,
+    "name": "Akbar Purnomo",
+    "nim": "2019091031",
+    "program_code": "TSP",
+    "status_krs": "Sudah",
+    "advisor_name": "Prof., Ir. FJ. Putuhena, M.Sc., Ph.D.",
+    "note": null
+  },
+  {
+    "no": 15,
+    "name": "Salman Al Farisi Hyuningkartiko",
+    "nim": "2019091044",
+    "program_code": "TSP",
+    "status_krs": "Sudah",
+    "advisor_name": "Prof. Dr. Ir. Agustinus Agus Setiawan, S.T., M.T., IPM",
+    "note": null
+  },
+  {
+    "no": 16,
+    "name": "Muhammad Zaini",
+    "nim": "2020091022",
+    "program_code": "TSP",
+    "status_krs": "Sudah",
+    "advisor_name": "Prof. Dr. Ir. Agustinus Agus Setiawan, S.T., M.T., IPM",
+    "note": null
+  },
+  {
+    "no": 17,
+    "name": "Abso Judo Marbun",
+    "nim": "2020091019",
+    "program_code": "TSP",
+    "status_krs": "Belum",
+    "advisor_name": "Dr. Ir Tri Nugraha Adikesuma, S.T., M.T",
+    "note": null
+  },
+  {
+    "no": 18,
+    "name": "Achmad Nuno Azra Nilam",
+    "nim": "2020081005",
+    "program_code": "SIF",
+    "status_krs": "Sudah",
+    "advisor_name": "Dr. Rufman Iman Akbar Effendi, S.E., M.Kom., M.M.",
+    "note": null
+  },
+  {
+    "no": 19,
+    "name": "Maura Fauziah Aprila",
+    "nim": "2021081099",
+    "program_code": "SIF",
+    "status_krs": "Sudah",
+    "advisor_name": "Dr. Rufman Iman Akbar Effendi, S.E., M.Kom., M.M.",
+    "note": null
+  },
+  {
+    "no": 20,
+    "name": "Jonathan Doloksaribu",
+    "nim": "2021081019",
+    "program_code": "SIF",
+    "status_krs": "Belum",
+    "advisor_name": "Marcello Singadji, S.Kom., M.T.",
+    "note": null
+  },
+  {
+    "no": 21,
+    "name": "Ryan Cornelis Neloe",
+    "nim": "2022081080",
+    "program_code": "SIF",
+    "status_krs": "Sudah",
+    "advisor_name": "Dr. Rufman Iman Akbar Effendi, S.E., M.Kom., M.M.",
+    "note": null
+  },
+  {
+    "no": 22,
+    "name": "Cinta Aurelya",
+    "nim": "2022081064",
+    "program_code": "SIF",
+    "status_krs": "Sudah",
+    "advisor_name": "Yunus Widjaja, S.Kom, M.M.",
+    "note": null
+  },
+  {
+    "no": 23,
+    "name": "Wisnu Wahyu Pamuji",
+    "nim": "2018081105",
+    "program_code": "SIF",
+    "status_krs": "Drop Out",
+    "advisor_name": "Marcello Singadji, S.Kom., M.T.",
+    "note": null
+  },
+  {
+    "no": 24,
+    "name": "Haris Winarya",
+    "nim": "2018081150",
+    "program_code": "SIF",
+    "status_krs": "Drop Out",
+    "advisor_name": "Chaerul Anwar, S.Kom., M.T.I.",
+    "note": null
+  },
+  {
+    "no": 25,
+    "name": "Zulton Bukhoiri Nasution",
+    "nim": "2018081151",
+    "program_code": "SIF",
+    "status_krs": "Drop Out",
+    "advisor_name": "Denny Ganjar Purnama, S.Si., M.T.I.",
+    "note": null
+  },
+  {
+    "no": 26,
+    "name": "Bhima Putera Darmawan",
+    "nim": "2019081006",
+    "program_code": "SIF",
+    "status_krs": "Belum",
+    "advisor_name": "Drs. Johannes Hamonangan Siregar, M.Ed, PhD.",
+    "note": null
+  },
+  {
+    "no": 27,
+    "name": "Alvin Romero Sudiro",
+    "nim": "2019081044",
+    "program_code": "SIF",
+    "status_krs": "Sudah",
+    "advisor_name": "Dr Safrizal, S.T., M.M., M.Kom.",
+    "note": null
+  },
+  {
+    "no": 28,
+    "name": "Dody Mulyady",
+    "nim": "2019081091",
+    "program_code": "SIF",
+    "status_krs": "Sudah",
+    "advisor_name": "Dr. Rufman Iman Akbar Effendi, S.E., M.Kom., M.M.",
+    "note": null
+  },
+  {
+    "no": 29,
+    "name": "Lukman Hakim",
+    "nim": "2019081134",
+    "program_code": "SIF",
+    "status_krs": "Sudah",
+    "advisor_name": "Augury El Rayeb, S.Kom., M.MSI.",
+    "note": null
+  },
+  {
+    "no": 30,
+    "name": "Bayu Wibi Nugroho",
+    "nim": "2019081144",
+    "program_code": "SIF",
+    "status_krs": "Sudah",
+    "advisor_name": "Augury El Rayeb, S.Kom., M.MSI.",
+    "note": null
+  },
+  {
+    "no": 31,
+    "name": "Asmaidin",
+    "nim": "2019081151",
+    "program_code": "SIF",
+    "status_krs": "Sudah",
+    "advisor_name": "Drs. Johannes Hamonangan Siregar, M.Ed, PhD.",
+    "note": null
+  },
+  {
+    "no": 32,
+    "name": "Dina Hapsari",
+    "nim": "2021081020",
+    "program_code": "SIF",
+    "status_krs": "Sudah",
+    "advisor_name": "Dr. Rufman Iman Akbar Effendi, S.E., M.Kom., M.M.",
+    "note": null
+  },
+  {
+    "no": 33,
+    "name": "Glorys Viandito",
+    "nim": "2021081025",
+    "program_code": "SIF",
+    "status_krs": "Belum",
+    "advisor_name": "Drs. Johannes Hamonangan Siregar, M.Ed, PhD.",
+    "note": null
+  },
+  {
+    "no": 34,
+    "name": "Arsyad Harada Oktafajri",
+    "nim": "2021081029",
+    "program_code": "SIF",
+    "status_krs": "Sudah",
+    "advisor_name": "Augury El Rayeb, S.Kom., M.MSI.",
+    "note": null
+  },
+  {
+    "no": 42,
+    "name": "Alfin Fauzi Habibi",
+    "nim": "2021081083",
+    "program_code": "SIF",
+    "status_krs": "Belum",
+    "advisor_name": "Denny Ganjar Purnama, S.Si., M.T.I.",
+    "note": null
+  },
+  {
+    "no": 36,
+    "name": "Alisha Sumahesa",
+    "nim": "2022081010",
+    "program_code": "SIF",
+    "status_krs": "Sudah",
+    "advisor_name": "Yunus Widjaja, S.Kom, M.M.",
+    "note": null
+  },
+  {
+    "no": 37,
+    "name": "Michael Thenu",
+    "nim": "2022081017",
+    "program_code": "SIF",
+    "status_krs": "Sudah",
+    "advisor_name": "Yunus Widjaja, S.Kom, M.M.",
+    "note": null
+  },
+  {
+    "no": 38,
+    "name": "Muhammad Rio Ilham",
+    "nim": "2022081051",
+    "program_code": "SIF",
+    "status_krs": "Sudah",
+    "advisor_name": "Denny Ganjar Purnama, S.Si., M.T.I.",
+    "note": null
+  },
+  {
+    "no": 39,
+    "name": "Saimam Abdel",
+    "nim": "2022081056",
+    "program_code": "SIF",
+    "status_krs": "Sudah",
+    "advisor_name": "Dr Safrizal, S.T., M.M., M.Kom.",
+    "note": null
+  },
+  {
+    "no": 40,
+    "name": "Muhammad Naufal Al Ghifary",
+    "nim": "2022081076",
+    "program_code": "SIF",
+    "status_krs": "Sudah",
+    "advisor_name": "Drs. Johannes Hamonangan Siregar, M.Ed, PhD.",
+    "note": null
+  },
+  {
+    "no": 41,
+    "name": "Rafif Femas Ervanto",
+    "nim": "2022081063",
+    "program_code": "SIF",
+    "status_krs": "Sudah",
+    "advisor_name": "Dr Safrizal, S.T., M.M., M.Kom.",
+    "note": null
+  },
+  {
+    "no": 43,
+    "name": "Fendy Fandita",
+    "nim": "2019081115",
+    "program_code": "SIF",
+    "status_krs": "Belum",
+    "advisor_name": "Chaerul Anwar, S.Kom., M.T.I.",
+    "note": null
+  },
+  {
+    "no": 44,
+    "name": "Vorian Gustaf Sumampouw",
+    "nim": "2021081014",
+    "program_code": "SIF",
+    "status_krs": "Belum",
+    "advisor_name": "Drs. Johannes Hamonangan Siregar, M.Ed, PhD.",
+    "note": "Memo Penghapusan SPP"
+  },
+  {
+    "no": 45,
+    "name": "Rezi Pamulla Sufilin",
+    "nim": "2021081100",
+    "program_code": "SIF",
+    "status_krs": "Belum",
+    "advisor_name": "Dr. Rufman Iman Akbar Effendi, S.E., M.Kom., M.M.",
+    "note": null
+  },
+  {
+    "no": 49,
+    "name": "Michael Wahyu Rizki Setiawan",
+    "nim": "2020071009",
+    "program_code": "INF",
+    "status_krs": "Belum",
+    "advisor_name": "Augury El Rayeb, S.Kom., M.MSI.",
+    "note": "Memo Penghapusan SPP"
+  },
+  {
+    "no": 46,
+    "name": "Alzidan Zulfan Amiraz",
+    "nim": "2019071004",
+    "program_code": "INF",
+    "status_krs": "Sudah",
+    "advisor_name": "Prio Handoko, S.Kom, M.T.I",
+    "note": null
+  },
+  {
+    "no": 47,
+    "name": "Muhammad Bayu Wijaya Putra",
+    "nim": "2022071029",
+    "program_code": "INF",
+    "status_krs": "Sudah",
+    "advisor_name": "Hendi Hermawan, S.T, M.T.I",
+    "note": null
+  },
+  {
+    "no": 48,
+    "name": "Maria Maristella Yosephine Kumaat",
+    "nim": "2022071054",
+    "program_code": "INF",
+    "status_krs": "Sudah",
+    "advisor_name": "Rinto Priambodo, S.T., M.T.I",
+    "note": null
+  },
+  {
+    "no": 56,
+    "name": "Afdonny Dimas Kurniawan Hutagalung",
+    "nim": "2020071016",
+    "program_code": "INF",
+    "status_krs": "Belum",
+    "advisor_name": "Mohammad Nasucha, ST., M.Sc., Ph.D.",
+    "note": null
+  },
+  {
+    "no": 50,
+    "name": "Khairullah Nurfitri Ramadhan",
+    "nim": "2021071009",
+    "program_code": "INF",
+    "status_krs": "Sudah",
+    "advisor_name": "Lathifah Alfat, S.T., M.T.",
+    "note": null
+  },
+  {
+    "no": 51,
+    "name": "Iqbal Ramadhan Saputra",
+    "nim": "2021071010",
+    "program_code": "INF",
+    "status_krs": "Sudah",
+    "advisor_name": "Lathifah Alfat, S.T., M.T.",
+    "note": null
+  },
+  {
+    "no": 52,
+    "name": "Rizky Mahendra",
+    "nim": "2021071012",
+    "program_code": "INF",
+    "status_krs": "Sudah",
+    "advisor_name": "Lathifah Alfat, S.T., M.T.",
+    "note": null
+  },
+  {
+    "no": 53,
+    "name": "Muhammad Daffa Stokhorst",
+    "nim": "2021071016",
+    "program_code": "INF",
+    "status_krs": "Sudah",
+    "advisor_name": "Lathifah Alfat, S.T., M.T.",
+    "note": null
+  },
+  {
+    "no": 54,
+    "name": "Muhammad Dzakwan Rauhillah",
+    "nim": "2021071021",
+    "program_code": "INF",
+    "status_krs": "Sudah",
+    "advisor_name": "Lathifah Alfat, S.T., M.T.",
+    "note": null
+  },
+  {
+    "no": 55,
+    "name": "Ahmad Wildan Akhyar",
+    "nim": "2021071070",
+    "program_code": "INF",
+    "status_krs": "Sudah",
+    "advisor_name": "Dr. Ida Nurhaida, S.T., M.T.",
+    "note": null
+  },
+  {
+    "no": 35,
+    "name": "Ayu Meita Sari",
+    "nim": "2021081102",
+    "program_code": "SIF",
+    "status_krs": "Belum/Cuti",
+    "advisor_name": "Mohammad Nasucha, ST., M.Sc., Ph.D.",
+    "note": null
+  }
+]

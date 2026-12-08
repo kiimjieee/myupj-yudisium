@@ -1,0 +1,74 @@
+PEMBARUAN AKUN DOSEN PA, ROLE GANDA, DAN TIM ICT
+================================================
+
+ISI PERUBAHAN
+-------------
+1. Akun placeholder Prodi (prodi_*) dinonaktifkan dan tidak lagi ditampilkan pada Tim ICT.
+2. Akun dosen PA dibuat dari nama dosen pembimbing pada 63 mahasiswa sampel yang dimuat dari workbook sumber.
+3. Mahasiswa sampel ditautkan ke akun dosen berdasarkan kolom advisor_name yang ada di workbook.
+4. Pak Cahyono menggunakan satu akun: dosen_cahyono_budy_santoso
+   - Hanya role Kaprodi Sistem Informasi
+   - Beliau dosen secara jabatan, tetapi bukan Dosen PA pada aplikasi ini
+5. Kaprodi Teknik Sipil menggunakan nama Dr. Tri Nugraha Adikesuma, ST., M.T.
+   Username tetap: kaprodi_tsp
+6. Halaman pemilihan role menampilkan seluruh role pada satu akun.
+7. Dosen PA hanya dapat melihat dan memeriksa pengajuan mahasiswa yang terhubung sebagai bimbingannya.
+8. Kaprodi dapat masuk sebagai Kaprodi untuk lingkup program studi sendiri.
+9. Akun admin FTD, TLC, JCAL, SKBP, KTI KP, KTI TA, dan Layanan Pas Foto tetap dinonaktifkan.
+10. Upload dokumen dan pengiriman pengajuan tetap khusus mahasiswa pemilik akun.
+
+USERNAME PAK CAHYONO
+--------------------
+Username : dosen_cahyono_budy_santoso
+Password : password
+Role     : Kaprodi Sistem Informasi saja
+
+USERNAME KAPRODI TEKNIK SIPIL
+-----------------------------
+Username : kaprodi_tsp
+Password : password
+Nama     : Dr. Tri Nugraha Adikesuma, ST., M.T.
+
+CARA MEMASANG PADA PROJECT YANG SUDAH ADA
+-----------------------------------------
+1. Hentikan server Laravel dengan Ctrl+C.
+2. Backup folder project dan database melalui phpMyAdmin.
+3. Ekstrak isi ZIP langsung ke root:
+   C:\xampp\htdocs\myupj-yudisium-srs
+4. Pastikan file artisan dan composer.json ada di folder tersebut.
+5. Buka PowerShell pada root project, jalankan:
+
+   php artisan migrate
+   php artisan db:seed --class="Database\Seeders\RoleAndLecturerSetupSeeder"
+   php artisan optimize:clear
+   php artisan view:clear
+
+6. Jalankan kembali:
+
+   php artisan serve --host=127.0.0.1 --port=8000
+
+7. Login dengan username dosen_cahyono_budy_santoso dan password password.
+8. Pilih role Dosen PA atau Kaprodi pada halaman Pilih Role.
+
+CATATAN KEAMANAN DATA
+---------------------
+- Jangan menjalankan php artisan migrate:fresh.
+- Jangan menjalankan php artisan db:seed biasa pada database yang sudah berisi data penting.
+  DatabaseSeeder lama juga menyiapkan ulang cohort demo; gunakan seeder khusus di atas.
+- Migration hanya menambah tabel user_roles dan kolom users.is_active serta menyalin role akun
+  yang sudah ada ke tabel penugasan role.
+- Seeder khusus menonaktifkan akun Prodi placeholder, membuat akun Dosen PA dari 63 mahasiswa sampel,
+  menautkan advisor_user_id berdasarkan nama pembimbing workbook, dan memperbarui dua identitas Kaprodi.
+- Penugasan manual Dosen PA dapat dikelola dari Tim ICT → Data Mahasiswa. Nama pembimbing Excel tidak ditimpa oleh penugasan akun.
+- Akun baru Dosen PA yang dibuat Tim ICT akan muncul pada tabel Pengguna aktif dan bisa dipilih untuk penautan mahasiswa.
+- Akun mahasiswa baru yang dibuat Tim ICT otomatis memperoleh role Mahasiswa; Tim ICT dapat memilih Dosen PA saat input mahasiswa.
+- Halaman login dan stylesheet autentikasi tidak diubah oleh patch ini.
+- Tidak ada data mahasiswa, dokumen unggahan, atau riwayat pengajuan yang sengaja dihapus.
+- Password awal semua akun demo adalah password. Ganti sebelum digunakan untuk lingkungan nyata.
+
+BATASAN
+-------
+Nama dosen diambil dari kolom advisor_name pada workbook. Akun Pak Cahyono dibuat sesuai
+instruksi pemilik project. Workbook sampel yang tersedia tidak mencantumkan Pak Cahyono sebagai
+advisor_name pada cohort yang dimuat, sehingga akun Dosen PA beliau dibuat tetapi daftar mahasiswa
+bimbingannya akan kosong sampai Tim ICT menautkan mahasiswa yang benar.

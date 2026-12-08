@@ -1,0 +1,41 @@
+PERBAIKAN HALAMAN DOKUMEN & HAK AKSES KAPRODI
+================================================
+
+ISI PERUBAHAN
+-------------
+1. Area detail pendaftaran dibuat satu kolom penuh agar panel Dokumen Persyaratan
+   dan form unggah tidak terlihat menyempit ke sisi kiri.
+2. Form unggah POB, sertifikat, dan dokumen persyaratan hanya tersedia untuk
+   mahasiswa pemilik pengajuan.
+3. Route unggah dokumen dan kirim pengajuan hanya menerima role mahasiswa.
+4. Kaprodi dapat membuka antrean Verifikasi Akademik, memantau pengajuan pada
+   program studinya, dan memverifikasi dokumen Prodi (termasuk POB/sertifikat)
+   setelah mahasiswa mengirim pengajuan.
+5. Sekprodi tetap dapat memantau serta mengelola daftar peserta eligible/bulk,
+   tetapi tidak dapat mengunggah atau memverifikasi dokumen.
+6. Pembatasan diterapkan di tampilan, route, dan controller, bukan hanya
+   menyembunyikan tombol.
+
+CARA MEMASANG PATCH
+-------------------
+1. Hentikan Laravel server dengan Ctrl+C.
+2. Backup folder project terlebih dahulu.
+3. Ekstrak isi ZIP patch langsung ke:
+   C:\xampp\htdocs\myupj-yudisium-srs
+4. Pilih Replace/Timpa jika Windows meminta konfirmasi.
+5. Buka PowerShell di folder project dan jalankan:
+   php artisan optimize:clear
+   php artisan view:clear
+6. Jalankan kembali:
+   php artisan serve --host=127.0.0.1 --port=8000
+7. Refresh browser dengan Ctrl+F5.
+
+DATABASE
+--------
+Patch ini tidak mengubah migration, seeder, .env, maupun database.
+Tidak perlu menjalankan migrate, db:seed, atau migrate:fresh.
+
+PENGUJIAN
+---------
+Seluruh file PHP diperiksa menggunakan php -l. Pengujian runtime dengan
+MySQL/browser harus dilanjutkan pada komputer lokal.

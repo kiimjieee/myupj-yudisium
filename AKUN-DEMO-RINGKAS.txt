@@ -1,0 +1,46 @@
+AKUN LOGIN MYUPJ YUDISIUM PROTOTYPE BARU
+Password semua akun: password
+
+TIM ICT
+- tim_ict
+
+MAHASISWA
+- Username adalah NIM masing-masing mahasiswa.
+- Lima Eligible prototype:
+  2019101017 — Mohamad Rendy Fauzhan Fadillah (Arsitektur)
+  2019061028 — Muhammad Fathur Rahman (DKV)
+  2019071004 — Alzidan Zulfan Amiraz (Informatika)
+  2019081091 — Dody Mulyady (Sistem Informasi)
+  2019091031 — Akbar Purnomo (Teknik Sipil)
+
+KAPRODI
+- kaprodi_ars
+- kaprodi_dkv
+- kaprodi_dp
+- kaprodi_inf
+- kaprodi_sif
+- kaprodi_tsp
+- kaprodi_ppar
+
+SEKPRODI
+- sekprodi_ars
+- sekprodi_dkv
+- sekprodi_dp
+- sekprodi_inf
+- sekprodi_sif
+- sekprodi_tsp
+- sekprodi_ppar
+
+ADMIN BIRO / UNIT AKTIF
+- admin_keuangan
+- admin_biro_pendidikan
+- admin_umum
+
+Unit FTD, TLC, JCAL, SKBP, KTI KP, KTI TA, dan Layanan Pas Foto tidak memiliki akun admin dan tidak menjadi antrean validasi aktif. Checklist workbook-nya tetap tersimpan sebagai riwayat historis.
+
+DOSEN PA
+- Username lengkap tersedia pada AKUN-LOGIN-MYUPJ-PROTOTYPE.csv
+- Format umum: dosen_ + slug nama dosen
+
+DAFTAR LENGKAP
+AKUN-LOGIN-MYUPJ-PROTOTYPE.csv

@@ -1,0 +1,144 @@
+/* Compact, responsive Laravel pagination for the custom MyUPJ UI. */
+.portal-pagination {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    flex-wrap: wrap !important;
+    gap: 10px 16px !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    min-width: 0 !important;
+    margin: 14px 0 2px !important;
+    padding: 13px 0 0 !important;
+    border-top: 1px solid #e7edf4 !important;
+    overflow: visible !important;
+    box-sizing: border-box !important;
+}
+
+.portal-pagination-summary {
+    flex: 0 1 auto !important;
+    color: #718198 !important;
+    font: 500 11px/1.4 'DM Sans', Arial, sans-serif !important;
+    white-space: nowrap !important;
+}
+
+.portal-pagination-summary strong {
+    color: #294968 !important;
+    font-weight: 700 !important;
+}
+
+.portal-pagination-controls,
+.portal-pagination-pages {
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    flex-wrap: wrap !important;
+    gap: 5px !important;
+    min-width: 0 !important;
+}
+
+.portal-pagination-link {
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    flex: 0 0 auto !important;
+    width: auto !important;
+    min-width: 32px !important;
+    max-width: none !important;
+    height: 32px !important;
+    min-height: 32px !important;
+    margin: 0 !important;
+    padding: 0 9px !important;
+    border: 1px solid #dce5ef !important;
+    border-radius: 7px !important;
+    background: #fff !important;
+    color: #315b83 !important;
+    font: 600 11px/1 'DM Sans', Arial, sans-serif !important;
+    text-align: center !important;
+    text-decoration: none !important;
+    white-space: nowrap !important;
+    box-shadow: none !important;
+    transform: none !important;
+    cursor: pointer !important;
+    box-sizing: border-box !important;
+}
+
+.portal-pagination-link:hover {
+    border-color: #9db8d5 !important;
+    background: #f2f7fc !important;
+    color: #174f89 !important;
+    transform: none !important;
+    box-shadow: none !important;
+}
+
+.portal-pagination-link.is-current {
+    border-color: #1d5a9c !important;
+    background: #1d5a9c !important;
+    color: #fff !important;
+    font-weight: 800 !important;
+}
+
+.portal-pagination-link.is-disabled {
+    border-color: #e6ebf1 !important;
+    background: #f5f7fa !important;
+    color: #a3afbd !important;
+    cursor: not-allowed !important;
+    pointer-events: none !important;
+}
+
+.portal-pagination-ellipsis {
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    min-width: 22px !important;
+    height: 32px !important;
+    color: #8796a8 !important;
+    font-size: 12px !important;
+}
+
+/* Some layouts wrap links() in .pagination. Keep that wrapper neutral. */
+.pagination {
+    display: block !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    min-width: 0 !important;
+    padding: 0 !important;
+    overflow: visible !important;
+}
+
+.pagination > .portal-pagination {
+    width: 100% !important;
+}
+
+/* Hard guard against oversized inline SVGs if a third-party view is used. */
+.portal-pagination svg {
+    display: none !important;
+    width: 14px !important;
+    height: 14px !important;
+    max-width: 14px !important;
+    max-height: 14px !important;
+}
+
+@media (max-width: 640px) {
+    .portal-pagination {
+        align-items: flex-start !important;
+        justify-content: center !important;
+    }
+
+    .portal-pagination-summary {
+        width: 100% !important;
+        text-align: center !important;
+    }
+
+    .portal-pagination-controls {
+        width: 100% !important;
+        justify-content: center !important;
+    }
+
+    .portal-pagination-link {
+        min-width: 30px !important;
+        height: 30px !important;
+        min-height: 30px !important;
+        font-size: 10px !important;
+    }
+}

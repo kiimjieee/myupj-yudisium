@@ -1,0 +1,100 @@
+/* MyUPJ visual refinement: consistent spacing, surfaces and iconography. */
+:root{
+  --navy:#12345b;--blue:#185da8;--blue2:#2d7dcc;--ink:#20344d;--muted:#71839b;
+  --line:rgba(80,119,166,.16);--surface:rgba(255,255,255,.86);--surface-strong:rgba(255,255,255,.96);
+  --shadow:0 18px 44px rgba(25,61,105,.085);--shadow-soft:0 9px 26px rgba(25,61,105,.065);
+}
+.ui-icon{display:inline-block;flex:0 0 auto;vertical-align:middle;overflow:visible}
+.icon-rotate-left{transform:rotate(180deg)}
+/* Header and navigation */
+.upj-header{box-shadow:0 7px 24px rgba(10,48,92,.16)}
+.upj-header-inner{min-height:104px;padding-top:17px;padding-bottom:17px}
+.upj-identity{gap:14px}
+.upj-logo-img{width:58px;height:58px;flex:0 0 58px;display:grid;place-items:center;border-radius:16px;background:#fff;border:1px solid rgba(255,255,255,.76);box-shadow:0 7px 20px rgba(5,25,62,.16);overflow:hidden}
+.upj-logo-img img{width:100%;height:100%;object-fit:contain;padding:4px}
+.identity-copy strong{letter-spacing:-.45px}
+.header-account-area{display:flex;align-items:center;gap:9px}
+.header-icon-link{width:40px;height:40px;display:grid;place-items:center;position:relative;border:1px solid rgba(255,255,255,.21);border-radius:13px;background:rgba(255,255,255,.11);color:#fff;transition:background .18s,transform .18s}
+.header-icon-link:hover{background:rgba(255,255,255,.22);transform:translateY(-2px)}
+.portal-profile-trigger{min-height:44px;padding:5px 9px 5px 6px;border:1px solid rgba(255,255,255,.19);border-radius:14px;background:rgba(255,255,255,.1);transition:background .18s}
+.portal-profile-trigger:hover,.portal-profile-menu[open] .portal-profile-trigger{background:rgba(255,255,255,.18)}
+.portal-profile-chevron{display:grid;place-items:center;color:rgba(255,255,255,.8)}
+.main-nav{background:rgba(255,255,255,.87);border-bottom-color:rgba(91,125,169,.16)}
+.main-nav-inner{gap:7px;min-height:58px}
+.nav-link{gap:9px;padding:14px 15px 13px;border:0;border-radius:11px;font-size:12px;transition:background .18s,color .18s,transform .18s}
+.nav-link:hover{transform:translateY(-1px);background:#eef5fd}
+.nav-link.active{background:#eaf3ff;color:#15579c;box-shadow:inset 0 0 0 1px rgba(78,139,205,.12)}
+.nav-link.active:after{content:"";position:absolute;left:15px;right:15px;bottom:5px;height:2px;border-radius:2px;background:#e6a13a}
+.nav-icon{width:19px;height:19px;display:grid;place-items:center;color:#6685aa}
+.nav-link.active .nav-icon{color:#155da8}
+/* Page title and content surfaces */
+.page-content{padding-top:28px;padding-bottom:40px}
+.page-heading{margin-bottom:24px}
+.page-heading h1,.student-welcome h1{letter-spacing:-.8px}
+.glass-card,.panel,.stat-card{border-color:rgba(255,255,255,.9);box-shadow:0 12px 32px rgba(26,64,108,.075);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px)}
+.glass-card,.panel{border-radius:19px}
+.panel{padding:22px}
+.glass-card{padding:23px}
+.panel-head,.section-title-row{gap:18px}
+.panel h2,.glass-card h2{letter-spacing:-.35px}
+.stat-card{border-radius:17px;padding:19px 20px;transition:transform .18s,box-shadow .18s}
+.stat-card:hover{transform:translateY(-2px);box-shadow:0 15px 34px rgba(26,64,108,.10)}
+/* Shared icon containers */
+.panel-icon,.notice-icon,.step-head-icon,.application-period-icon,.quick-action-icon,.empty-state-icon,.doc-icon,.check-icon,.alert-symbol,.gate-button-icon,.menu-icon{display:inline-flex;align-items:center;justify-content:center;flex:0 0 auto}
+.panel-icon{width:39px;height:39px;border-radius:13px;background:linear-gradient(145deg,#eaf3ff,#dcecff);color:#1a65ad;box-shadow:inset 0 0 0 1px rgba(81,143,210,.09)}
+.notice-icon{width:34px;height:34px;background:#e9f2ff;color:#286cae;border-radius:12px}
+.step-head-icon{height:38px;width:38px;border-radius:12px;background:rgba(255,255,255,.16);color:#fff}
+.application-period-icon{width:42px;height:42px;border-radius:13px;background:#eaf3ff;color:#1b65ab}
+.quick-action-icon{height:42px;width:42px;border-radius:13px;background:linear-gradient(145deg,#edf5ff,#e2efff);color:#1d64a6;box-shadow:inset 0 0 0 1px rgba(74,132,195,.09)}
+.quick-action-arrow{display:grid;place-items:center;color:#7292b7;transition:transform .18s,color .18s}
+.quick-action:hover .quick-action-arrow{transform:translateX(3px);color:#185da8}
+.empty-state-icon{width:46px;height:46px;margin:0 auto 10px;border-radius:15px;background:#e8f6ee;color:#18845b}
+.doc-icon{width:38px;height:38px;border-radius:12px;background:#fff0ef;color:#bb5960}
+.alert-symbol{width:24px;height:24px;border-radius:9px}
+.menu-icon{width:26px;height:26px;border-radius:9px;background:#eff5fd;color:#4777aa}
+.portal-profile-links a:hover .menu-icon{background:#e2efff;color:#155da8}
+/* Buttons, form controls and tables */
+.button{min-height:37px;border-radius:11px;padding:9px 15px;font-size:11px;letter-spacing:.05px}
+.button-primary{background:linear-gradient(115deg,#1b5fa8,#2b7bc5);box-shadow:0 6px 15px rgba(26,91,158,.13)}
+.button:focus-visible,.nav-link:focus-visible,.header-icon-link:focus-visible{outline:3px solid rgba(48,127,205,.28);outline-offset:2px}
+.form-stack input,.form-stack select,.form-stack textarea,.upload-form input,.upload-form select,.rule-card input,.search-bar input,.mini-edit input,.group-edit input,.unit-decision input{min-height:40px;border-radius:11px;padding:10px 12px;font-size:12px}
+.table-wrap{border-radius:14px;background:rgba(255,255,255,.56)}
+th{background:#f0f5fb;color:#5d7594}
+th,td{padding:13px 12px}
+tbody tr:hover{background:#f4f8fd}
+.status-pill{padding:6px 11px;font-size:10px;letter-spacing:.05px}
+/* Role gateway and profile pages */
+.gate-body{background:radial-gradient(ellipse at 10% 10%,rgba(68,132,197,.13),transparent 30%),radial-gradient(ellipse at 91% 82%,rgba(73,138,190,.11),transparent 32%),linear-gradient(145deg,#edf3fa 0%,#e6eef7 55%,#f5f8fc 100%)}
+.gate-stage{border-radius:25px;box-shadow:0 25px 70px rgba(24,54,88,.16);border-color:rgba(255,255,255,.86)}
+.gate-header{min-height:160px;padding:28px 36px;background-image:radial-gradient(circle at 80% 25%,rgba(255,255,255,.10),transparent 24%),linear-gradient(115deg,#174b86 0%,#1e68a8 55%,#12477f 100%)}
+.gate-logo-wrap{width:88px;height:88px;flex-basis:88px;border-radius:20px}
+.gate-logo-wrap img{padding:4px}
+.gate-head-button{min-height:42px;border-radius:12px;background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.2);font-size:12px}
+.gate-head-button:hover{background:rgba(255,255,255,.22)}
+.gate-button-icon{display:grid;place-items:center}
+.gate-module-card,.gate-role-choice{border-radius:17px;box-shadow:0 9px 25px rgba(29,62,99,.065);transition:transform .2s,box-shadow .2s,border-color .2s}
+.gate-module-card:hover,.gate-role-choice:hover{transform:translateY(-3px);box-shadow:0 17px 34px rgba(29,62,99,.11)}
+.gate-module-open{display:flex;align-items:center;gap:8px}
+.gate-module-open b{display:inline-flex;align-items:center;transition:transform .18s}
+.gate-module-card:hover .gate-module-open b{transform:translateX(3px)}
+.gate-role-choice-arrow{display:grid;place-items:center;border-radius:10px;background:#edf4fc;color:#1c63a4}
+.gate-role-choice:hover .gate-role-choice-arrow{background:#e3effd}
+.gate-role-note>span{display:grid;place-items:center}
+.gate-back-link{display:inline-flex;align-items:center;gap:8px}
+.gate-footer{color:#71849b}
+/* Student steps and document details */
+.student-step{border-radius:14px;transition:background .18s,transform .18s}
+.student-step:hover{transform:translateX(2px)}
+.step-number{box-shadow:0 2px 5px rgba(20,58,101,.04)}
+.document-row{border-radius:14px;background:rgba(255,255,255,.74)}
+.application-hero{border-radius:19px;box-shadow:0 12px 30px rgba(26,64,108,.07)}
+.upload-form{border-radius:15px;background:rgba(239,246,255,.82)}
+/* Profile dropdown */
+.portal-profile-dropdown{border:1px solid rgba(255,255,255,.9);box-shadow:0 22px 52px rgba(20,48,84,.18);border-radius:17px}
+.portal-profile-links a,.portal-profile-footer a,.portal-profile-footer button{border-radius:10px;transition:background .16s,color .16s}
+.portal-profile-footer a,.portal-profile-footer button{display:flex;align-items:center;gap:9px}
+.portal-profile-footer a:hover,.portal-profile-footer button:hover{background:#f0f5fb}
+/* Responsive refinements */
+@media(max-width:900px){.page-content{padding:22px 22px 30px}.main-nav-inner{padding:0 22px}}
+@media(max-width:700px){.upj-header-inner{padding:14px 16px;min-height:82px}.upj-logo-img{width:46px;height:46px;flex-basis:46px;border-radius:12px}.identity-copy strong{font-size:15px}.identity-copy em{font-size:9px}.header-icon-link{width:35px;height:35px}.portal-profile-trigger-copy{max-width:130px}.main-nav-inner{padding:0 14px;gap:4px}.nav-link{padding:12px 11px;font-size:11px}.page-content{padding:19px 14px 28px}.glass-card{padding:18px}.panel{padding:17px}.gate-body{padding:12px}.gate-stage{margin:8px auto 18px;border-radius:18px}.gate-header{padding:18px;min-height:auto}.gate-logo-wrap{width:58px;height:58px;flex-basis:58px;border-radius:14px}}
+@media(prefers-reduced-motion:reduce){.ui-icon,*{transition:none!important;animation:none!important}}

@@ -1,0 +1,31 @@
+INSTALASI BARU — MYUPJ YUDISIUM PROTOTYPE
+
+1. Ekstrak folder proyek sehingga lokasinya C:\xampp\htdocs\myupj-yudisium-srs.
+2. Nyalakan Apache dan MySQL dari XAMPP.
+3. Buka http://localhost/phpmyadmin.
+4. Import CREATE_DATABASE.sql atau buat database myupj_yudisium_srs_baru.
+5. Pastikan PHP XAMPP (8.2+) dan Composer tersedia di PATH.
+6. Buka PowerShell:
+   cd C:\xampp\htdocs\myupj-yudisium-srs
+7. Pastikan composer.json dan artisan terlihat:
+   dir composer.json, artisan
+8. Jalankan:
+   .\setup_windows.bat
+9. Setelah selesai jalankan:
+   .\run_windows.bat
+10. Buka http://127.0.0.1:8000
+
+PENTING:
+- Proyek ini menggunakan database baru: myupj_yudisium_srs_baru.
+- Jangan menyalin .env atau database dari proyek lama.
+- Jangan jalankan migrate:fresh pada database yang ingin dipertahankan.
+- Semua akun demo menggunakan password: password.
+- Proyek ini hanya prototype lokal, bukan terhubung ke server MyUPJ produksi.
+
+PERINGATAN DATA SEEDER:
+- Setup menjalankan `php artisan migrate --seed` pada database baru.
+- DatabaseSeeder dan WorkbookApprovalSimulationSeeder disediakan untuk database prototype;
+  seeder dapat menyusun ulang cohort mahasiswa dan me-refresh pendaftaran periode prototype.
+- Backup database sebelum menjalankan `php artisan db:seed` pada database yang sudah berisi
+  data yang ingin dipertahankan. Jangan gunakan seeder pada database produksi.
+- Jangan jalankan `php artisan migrate:fresh` pada database yang ingin dipertahankan.

@@ -1,0 +1,272 @@
+/* MyUPJ appearance tune: restores campus imagery and refines student progress steps.
+   Loaded last from shared post-login layouts; auth pages are intentionally excluded. */
+:root {
+    --myupj-navy: #12365f;
+    --myupj-blue: #1d5f9f;
+    --myupj-blue-2: #2d7cc0;
+    --myupj-ink: #183654;
+    --myupj-muted: #647d99;
+    --myupj-line: rgba(78, 117, 158, .16);
+    --myupj-surface: rgba(255, 255, 255, .88);
+}
+
+/* Campus photo: place this after existing portal overrides so the image remains visible. */
+body.app-body,
+body.gate-body {
+    min-height: 100vh !important;
+    background-color: #eaf2fc !important;
+    background-image:
+        linear-gradient(135deg, rgba(242, 247, 253, .50), rgba(232, 242, 254, .60)),
+        url('../images/background-gedung-upj.jpg') !important;
+    background-position: center center !important;
+    background-repeat: no-repeat !important;
+    background-size: cover !important;
+    background-attachment: fixed !important;
+}
+
+/* Calm glass surfaces let the campus image show through without reducing readability. */
+body.app-body .glass-card,
+body.app-body .panel,
+body.app-body .stat-card {
+    background-color: rgba(255, 255, 255, .89) !important;
+    border-color: rgba(255, 255, 255, .88) !important;
+    box-shadow: 0 14px 36px rgba(26, 64, 108, .075) !important;
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+}
+
+/* Student registration steps: softer header, better hierarchy, connected progress rail. */
+body.app-body .step-card {
+    position: sticky;
+    top: 18px;
+    overflow: hidden !important;
+    padding: 0 !important;
+    border: 1px solid rgba(255, 255, 255, .9) !important;
+    border-radius: 22px !important;
+    background: rgba(255, 255, 255, .90) !important;
+    box-shadow: 0 16px 38px rgba(28, 68, 112, .09) !important;
+}
+
+body.app-body .step-card-head {
+    position: relative !important;
+    display: flex !important;
+    align-items: center !important;
+    gap: 13px !important;
+    min-height: 94px !important;
+    margin: 12px 12px 0 !important;
+    padding: 17px 18px !important;
+    overflow: hidden !important;
+    border: 1px solid rgba(255, 255, 255, .22) !important;
+    border-radius: 17px !important;
+    color: #fff !important;
+    background: linear-gradient(125deg, #1b5b99 0%, #174b83 58%, #123d6c 100%) !important;
+    box-shadow: 0 9px 22px rgba(16, 68, 120, .18) !important;
+}
+
+body.app-body .step-card-head::before {
+    content: "✓";
+    z-index: 1;
+    display: grid;
+    flex: 0 0 42px;
+    width: 42px;
+    height: 42px;
+    place-items: center;
+    border: 1px solid rgba(255, 255, 255, .28);
+    border-radius: 14px;
+    color: #fff;
+    background: rgba(255, 255, 255, .13);
+    font-size: 19px;
+    font-weight: 700;
+}
+
+body.app-body .step-card-head::after {
+    content: "";
+    position: absolute;
+    right: -35px;
+    top: -72px;
+    width: 164px;
+    height: 164px;
+    border: 18px solid rgba(255, 255, 255, .085);
+    border-radius: 50%;
+    pointer-events: none;
+}
+
+body.app-body .step-card-head > div {
+    position: relative;
+    z-index: 2;
+    min-width: 0;
+}
+
+body.app-body .step-card-head h2 {
+    margin: 0 0 5px !important;
+    color: #fff !important;
+    font-size: 15px !important;
+    font-weight: 750 !important;
+    letter-spacing: -.2px;
+}
+
+body.app-body .step-card-head p {
+    display: block !important;
+    margin: 0 !important;
+    color: rgba(255, 255, 255, .82) !important;
+    font-size: 10.5px !important;
+    line-height: 1.5 !important;
+}
+
+body.app-body .step-head-icon {
+    display: none !important;
+}
+
+body.app-body .student-steps {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    padding: 15px 15px 10px !important;
+}
+
+body.app-body .student-steps::before {
+    content: "";
+    position: absolute;
+    z-index: 0;
+    top: 34px;
+    bottom: 31px;
+    left: 36px;
+    width: 2px;
+    border-radius: 3px;
+    background: linear-gradient(180deg, #b9d4ef 0%, #d9e6f3 75%, rgba(217, 230, 243, .25) 100%);
+}
+
+body.app-body .student-step {
+    position: relative !important;
+    z-index: 1;
+    display: flex !important;
+    align-items: flex-start !important;
+    gap: 12px !important;
+    min-height: 62px;
+    margin: 0 !important;
+    padding: 11px 10px !important;
+    border: 1px solid transparent !important;
+    border-radius: 15px !important;
+    color: var(--myupj-ink) !important;
+    background: transparent !important;
+    text-decoration: none;
+    transition: background .18s ease, border-color .18s ease, transform .18s ease, box-shadow .18s ease;
+}
+
+body.app-body .student-step:hover {
+    transform: translateX(2px);
+    border-color: rgba(83, 133, 184, .13) !important;
+    background: rgba(237, 245, 253, .78) !important;
+}
+
+body.app-body .student-step.is-current {
+    border-color: rgba(69, 132, 195, .17) !important;
+    background: linear-gradient(110deg, rgba(231, 242, 255, .98), rgba(246, 250, 255, .94)) !important;
+    box-shadow: inset 3px 0 0 #226db2, 0 5px 15px rgba(29, 88, 147, .055) !important;
+}
+
+body.app-body .student-step.is-current .step-copy strong {
+    color: #174d82 !important;
+}
+
+body.app-body .student-step.is-current .step-copy small {
+    color: #607d9b !important;
+}
+
+body.app-body .step-number {
+    position: relative;
+    z-index: 2;
+    display: grid !important;
+    flex: 0 0 34px !important;
+    width: 34px !important;
+    height: 34px !important;
+    place-items: center;
+    border: 1px solid #d5e1ed !important;
+    border-radius: 50% !important;
+    color: #7188a2 !important;
+    background: #fff !important;
+    box-shadow: 0 2px 7px rgba(27, 64, 103, .07) !important;
+    font-size: 11px !important;
+    font-weight: 750 !important;
+}
+
+body.app-body .student-step.is-current .step-number {
+    border-color: #1f65a7 !important;
+    color: #fff !important;
+    background: linear-gradient(145deg, #287bc0, #165691) !important;
+    box-shadow: 0 5px 12px rgba(29, 96, 158, .24) !important;
+}
+
+body.app-body .student-step.is-done .step-number {
+    border-color: #b9e5d0 !important;
+    color: #147b53 !important;
+    background: #e8f7ef !important;
+}
+
+body.app-body .step-copy {
+    min-width: 0;
+    padding-top: 1px;
+}
+
+body.app-body .step-copy strong {
+    display: block;
+    color: #284866 !important;
+    font-size: 12px !important;
+    font-weight: 750 !important;
+    line-height: 1.4;
+}
+
+body.app-body .step-copy small {
+    display: block;
+    margin-top: 4px !important;
+    color: #71859d !important;
+    font-size: 10px !important;
+    line-height: 1.5 !important;
+}
+
+body.app-body .step-help {
+    display: flex;
+    gap: 10px;
+    margin: 2px 12px 12px;
+    padding: 13px 14px !important;
+    border: 1px solid rgba(94, 137, 180, .13) !important;
+    border-radius: 15px !important;
+    background: rgba(241, 247, 253, .78) !important;
+}
+
+body.app-body .step-help > span {
+    display: grid;
+    flex: 0 0 25px;
+    width: 25px;
+    height: 25px;
+    place-items: center;
+    border-radius: 9px;
+    color: #1c63a4 !important;
+    background: #e3effd !important;
+}
+
+body.app-body .step-help strong {
+    color: #294c70 !important;
+    font-size: 10.5px !important;
+}
+
+body.app-body .step-help small,
+body.app-body .step-help a {
+    color: #71859b !important;
+    font-size: 9.5px !important;
+    line-height: 1.5;
+}
+
+@media (max-width: 900px) {
+    body.app-body .step-card { position: static !important; }
+    body.app-body .student-steps::before { display: none; }
+}
+
+@media (max-width: 600px) {
+    body.app-body, body.gate-body {
+        background-attachment: scroll !important;
+        background-position: center top !important;
+    }
+    body.app-body .student-steps { display: flex !important; flex-direction: column !important; }
+}

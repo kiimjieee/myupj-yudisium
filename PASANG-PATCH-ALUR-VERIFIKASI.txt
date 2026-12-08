@@ -1,0 +1,30 @@
+PATCH ALUR VERIFIKASI DOSEN PA -> KAPRODI -> UNIT/BIRO
+
+ISI PERUBAHAN
+- Tidak ada tahap "Verifikasi Prodi" yang berdiri sendiri.
+- Mahasiswa mengirim pengajuan ke Dosen PA jika dosen PA aktif sudah tertaut.
+- Jika mahasiswa tidak memiliki Dosen PA aktif, tahap Dosen PA ditandai Tidak diperlukan dan pengajuan langsung ke Kaprodi.
+- Dosen PA menyetujui -> status menjadi kaprodi_review.
+- Kaprodi menyetujui -> status langsung menjadi unit_review.
+- Antrean Unit/Biro (Keuangan, Umum, Biro Pendidikan) baru terbuka setelah persetujuan Kaprodi.
+- Status Terdaftar hanya tercapai setelah seluruh unit valid, persyaratan wajib terpenuhi, serta tahap Dosen PA (jika diperlukan) dan Kaprodi selesai.
+
+CARA MEMASANG
+1. Backup folder project dan database terlebih dahulu.
+2. Stop server Laravel dengan Ctrl+C.
+3. Ekstrak seluruh isi ZIP langsung ke root project, misalnya:
+   C:\xampp\htdocs\myupj-yudisium-srs
+   Pilih Replace jika diminta.
+4. Buka PowerShell di root project dan jalankan:
+   php artisan migrate
+   php artisan view:clear
+   php artisan optimize:clear
+5. Jalankan lagi server Laravel pada port yang biasa dipakai, misalnya:
+   php artisan serve --host=127.0.0.1 --port=8001
+6. Login ulang lalu uji alur dengan akun Mahasiswa -> Dosen PA -> Kaprodi -> Admin Unit.
+
+PENTING
+- Tidak perlu menjalankan db:seed atau migrate:fresh.
+- Migration menyesuaikan status antrean lama dan nama tahap review "prodi" menjadi tahap Dosen PA/Kaprodi tanpa menghapus dokumen atau data mahasiswa.
+- Riwayat aktivitas lama tetap disimpan sebagai jejak historis.
+- Aplikasi ini adalah prototype lokal; hasil transisi harus diuji di database lokal.

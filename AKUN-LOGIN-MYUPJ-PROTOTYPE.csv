@@ -1,0 +1,114 @@
+Peran,Nama,Lingkup,Username / ID,Password awal,Catatan
+Tim ICT,Tim ICT,Seluruh program & unit,tim_ict,password,"Pengelolaan sistem, master data, akun, periode, monitoring dan finalisasi."
+Admin Biro/Unit,Admin Biro Keuangan,Biro Keuangan,admin_keuangan,password,Hanya mengakses antrean dan keputusan unit Biro Keuangan.
+Admin Biro/Unit,Admin Biro Pendidikan,Biro Pendidikan,admin_biro_pendidikan,password,Hanya mengakses antrean dan keputusan unit Biro Pendidikan.
+Admin Biro/Unit,Admin Biro Umum,Biro Umum,admin_umum,password,Hanya mengakses antrean dan keputusan unit Biro Umum.
+Kaprodi,Kaprodi Arsitektur,Arsitektur,kaprodi_ars,password,Akses pengajuan dan keputusan di program studi sendiri.
+Sekprodi,Sekprodi Arsitektur,Arsitektur,sekprodi_ars,password,Mengelola peserta eligible dan draft massal pada program studi sendiri.
+Kaprodi,Kaprodi Desain Komunikasi Visual,Desain Komunikasi Visual,kaprodi_dkv,password,Akses pengajuan dan keputusan di program studi sendiri.
+Sekprodi,Sekprodi Desain Komunikasi Visual,Desain Komunikasi Visual,sekprodi_dkv,password,Mengelola peserta eligible dan draft massal pada program studi sendiri.
+Kaprodi,Kaprodi Desain Produk,Desain Produk,kaprodi_dp,password,Akses pengajuan dan keputusan di program studi sendiri.
+Sekprodi,Sekprodi Desain Produk,Desain Produk,sekprodi_dp,password,Mengelola peserta eligible dan draft massal pada program studi sendiri.
+Kaprodi,Kaprodi Informatika,Informatika,kaprodi_inf,password,Akses pengajuan dan keputusan di program studi sendiri.
+Sekprodi,Sekprodi Informatika,Informatika,sekprodi_inf,password,Mengelola peserta eligible dan draft massal pada program studi sendiri.
+Sekprodi,Sekprodi Sistem Informasi,Sistem Informasi,sekprodi_sif,password,Mengelola peserta eligible dan draft massal pada program studi sendiri.
+Kaprodi,"Dr. Tri Nugraha Adikesuma, ST., M.T.",Teknik Sipil,kaprodi_tsp,password,Akses pengajuan dan keputusan di program studi sendiri.
+Sekprodi,Sekprodi Teknik Sipil,Teknik Sipil,sekprodi_tsp,password,Mengelola peserta eligible dan draft massal pada program studi sendiri.
+Kaprodi,Kaprodi Pendidikan Profesi Arsitek,Pendidikan Profesi Arsitek,kaprodi_ppar,password,Akses pengajuan dan keputusan di program studi sendiri.
+Sekprodi,Sekprodi Pendidikan Profesi Arsitek,Pendidikan Profesi Arsitek,sekprodi_ppar,password,Mengelola peserta eligible dan draft massal pada program studi sendiri.
+Dosen PA,"Ismail Alif Siregar, S.Sn., M.A.",Mahasiswa bimbingan pada sampel,dosen_ismail_alif_siregar_s_sn_m_a,password,Hanya dapat memeriksa mahasiswa yang ditautkan sebagai bimbingannya.
+Dosen PA,"Toufiq Panji Wisesa, S.Ds., M.Sn.",Mahasiswa bimbingan pada sampel,dosen_toufiq_panji_wisesa_s_ds_m_sn,password,Hanya dapat memeriksa mahasiswa yang ditautkan sebagai bimbingannya.
+Dosen PA,"Teddy Mohamad Darajat, S.Sn., M.Ds.",Mahasiswa bimbingan pada sampel,dosen_teddy_mohamad_darajat_s_sn_m_ds,password,Hanya dapat memeriksa mahasiswa yang ditautkan sebagai bimbingannya.
+Dosen PA,"Hari Nugraha Ranudinata, S.Ds.,",Mahasiswa bimbingan pada sampel,dosen_hari_nugraha_ranudinata_s_ds,password,Hanya dapat memeriksa mahasiswa yang ditautkan sebagai bimbingannya.
+Dosen PA,"Tommi, S.Ds, M.Ds",Mahasiswa bimbingan pada sampel,dosen_tommi_s_ds_m_ds,password,Hanya dapat memeriksa mahasiswa yang ditautkan sebagai bimbingannya.
+Dosen PA,"Achmad Nur Kholis, S.Sn., M.Sn",Mahasiswa bimbingan pada sampel,dosen_achmad_nur_kholis_s_sn_m_sn,password,Hanya dapat memeriksa mahasiswa yang ditautkan sebagai bimbingannya.
+Dosen PA,"Ratno Suprapto, S.Sn, M.Ds",Mahasiswa bimbingan pada sampel,dosen_ratno_suprapto_s_sn_m_ds,password,Hanya dapat memeriksa mahasiswa yang ditautkan sebagai bimbingannya.
+Dosen PA,"Desi Dwi Kristanto, S.Ds., M.Ds,",Mahasiswa bimbingan pada sampel,dosen_desi_dwi_kristanto_s_ds_m_ds,password,Hanya dapat memeriksa mahasiswa yang ditautkan sebagai bimbingannya.
+Dosen PA,"Retno Purwanti Murdaningsih, S.Sn, M.Ds",Mahasiswa bimbingan pada sampel,dosen_retno_purwanti_murdaningsih_s_sn_m_ds,password,Hanya dapat memeriksa mahasiswa yang ditautkan sebagai bimbingannya.
+Dosen PA,"Muhammad Tafakur, S.Ds., M.Ds.",Mahasiswa bimbingan pada sampel,dosen_muhammad_tafakur_s_ds_m_ds,password,Hanya dapat memeriksa mahasiswa yang ditautkan sebagai bimbingannya.
+Dosen PA,"Afusa Nidya Kinasih, S.Sn., M.Sn",Mahasiswa bimbingan pada sampel,dosen_afusa_nidya_kinasih_s_sn_m_sn,password,Hanya dapat memeriksa mahasiswa yang ditautkan sebagai bimbingannya.
+Dosen PA,"Prio Handoko, S.Kom, M.T.I",Mahasiswa bimbingan pada sampel,dosen_prio_handoko_s_kom_m_t_i,password,Hanya dapat memeriksa mahasiswa yang ditautkan sebagai bimbingannya.
+Dosen PA,"Mohammad Nasucha, ST., M.Sc., Ph.D.",Mahasiswa bimbingan pada sampel,dosen_mohammad_nasucha_st_m_sc_ph_d,password,Hanya dapat memeriksa mahasiswa yang ditautkan sebagai bimbingannya.
+Dosen PA,"Lathifah Alfat, S.T., M.T.",Mahasiswa bimbingan pada sampel,dosen_lathifah_alfat_s_t_m_t,password,Hanya dapat memeriksa mahasiswa yang ditautkan sebagai bimbingannya.
+Dosen PA,"Dr. Ida Nurhaida, S.T., M.T.",Mahasiswa bimbingan pada sampel,dosen_dr_ida_nurhaida_s_t_m_t,password,Hanya dapat memeriksa mahasiswa yang ditautkan sebagai bimbingannya.
+Dosen PA,"Hendi Hermawan, S.T, M.T.I",Mahasiswa bimbingan pada sampel,dosen_hendi_hermawan_s_t_m_t_i,password,Hanya dapat memeriksa mahasiswa yang ditautkan sebagai bimbingannya.
+Dosen PA,"Augury El Rayeb, S.Kom., M.MSI.",Mahasiswa bimbingan pada sampel,dosen_augury_el_rayeb_s_kom_m_msi,password,Hanya dapat memeriksa mahasiswa yang ditautkan sebagai bimbingannya.
+Dosen PA,"Chaerul Anwar, S.Kom., M.T.I.",Mahasiswa bimbingan pada sampel,dosen_chaerul_anwar_s_kom_m_t_i,password,Hanya dapat memeriksa mahasiswa yang ditautkan sebagai bimbingannya.
+Dosen PA,"Yunus Widjaja, S.Kom, M.M.",Mahasiswa bimbingan pada sampel,dosen_yunus_widjaja_s_kom_m_m,password,Hanya dapat memeriksa mahasiswa yang ditautkan sebagai bimbingannya.
+Dosen PA,"Prof., Ir. FJ. Putuhena, M.Sc., Ph.D.",Mahasiswa bimbingan pada sampel,dosen_prof_ir_fj_putuhena_m_sc_ph_d,password,Hanya dapat memeriksa mahasiswa yang ditautkan sebagai bimbingannya.
+Dosen PA,"Prof., Ir., Dr.-Ing. Harianto Hardjasaputra",Mahasiswa bimbingan pada sampel,dosen_prof_ir_dr_ing_harianto_hardjasaputra,password,Hanya dapat memeriksa mahasiswa yang ditautkan sebagai bimbingannya.
+Dosen PA,"Ir. Fredy Jhon Philip Sitorus, S.T, M.T.",Mahasiswa bimbingan pada sampel,dosen_ir_fredy_jhon_philip_sitorus_s_t_m_t,password,Hanya dapat memeriksa mahasiswa yang ditautkan sebagai bimbingannya.
+Dosen PA,"Rizka Arbaningrum, S.T., M.T.",Mahasiswa bimbingan pada sampel,dosen_rizka_arbaningrum_s_t_m_t,password,Hanya dapat memeriksa mahasiswa yang ditautkan sebagai bimbingannya.
+Dosen PA,"Ir. Galih Wulandari Subagyo, S.T., M.T.",Mahasiswa bimbingan pada sampel,dosen_ir_galih_wulandari_subagyo_s_t_m_t,password,Hanya dapat memeriksa mahasiswa yang ditautkan sebagai bimbingannya.
+Dosen PA,"Ratna Safitri, S.T., M.Ars.",Mahasiswa bimbingan pada sampel,dosen_ratna_safitri_s_t_m_ars,password,Hanya dapat memeriksa mahasiswa yang ditautkan sebagai bimbingannya.
+Dosen PA,"Ar. Sultan Yazid, S.Ars., M.Ars. IAI.",Mahasiswa bimbingan pada sampel,dosen_ar_sultan_yazid_s_ars_m_ars_iai,password,Hanya dapat memeriksa mahasiswa yang ditautkan sebagai bimbingannya.
+Dosen PA,"Meirisa Trinkawati, S.T., M.Sc.",Mahasiswa bimbingan pada sampel,dosen_meirisa_trinkawati_s_t_m_sc,password,Hanya dapat memeriksa mahasiswa yang ditautkan sebagai bimbingannya.
+Dosen PA,"Ar. Titus Kurniawan, ST., M.Ars., IAI.",Mahasiswa bimbingan pada sampel,dosen_ar_titus_kurniawan_st_m_ars_iai,password,Hanya dapat memeriksa mahasiswa yang ditautkan sebagai bimbingannya.
+Mahasiswa,Ilham Navin Yusman,Desain Produk,2019057006,password,Login mahasiswa; hanya dapat melihat profil dan pengajuannya sendiri.
+Mahasiswa,Muhammad Raby Razan,Desain Produk,2021051007,password,Login mahasiswa; hanya dapat melihat profil dan pengajuannya sendiri.
+Mahasiswa,Marcella Anggita Putri Maharani,Desain Produk,2022051002,password,Login mahasiswa; hanya dapat melihat profil dan pengajuannya sendiri.
+Mahasiswa,Dwi Ayu Septianingsih,Desain Produk,2022051003,password,Login mahasiswa; hanya dapat melihat profil dan pengajuannya sendiri.
+Mahasiswa,Faira Mahaputrinda Faisal,Desain Produk,2022051004,password,Login mahasiswa; hanya dapat melihat profil dan pengajuannya sendiri.
+Mahasiswa,Nur Muhammad Violan Ramadhan,Desain Produk,2022051005,password,Login mahasiswa; hanya dapat melihat profil dan pengajuannya sendiri.
+Mahasiswa,Jasmine Reyna Maharani,Desain Produk,2022051006,password,Login mahasiswa; hanya dapat melihat profil dan pengajuannya sendiri.
+Mahasiswa,Patricia Odelynn Gunawan,Desain Produk,2022051007,password,Login mahasiswa; hanya dapat melihat profil dan pengajuannya sendiri.
+Mahasiswa,Praditya Arzaqi Anantyo,Desain Produk,2022051008,password,Login mahasiswa; hanya dapat melihat profil dan pengajuannya sendiri.
+Mahasiswa,Yuthi Alfarizzi,Desain Produk,2022051009,password,Login mahasiswa; hanya dapat melihat profil dan pengajuannya sendiri.
+Mahasiswa,Muhammad Fathur Rahman,Desain Komunikasi Visual,2019061028,password,Login mahasiswa; hanya dapat melihat profil dan pengajuannya sendiri.
+Mahasiswa,Achmad Al Hafiz,Desain Komunikasi Visual,2021061024,password,Login mahasiswa; hanya dapat melihat profil dan pengajuannya sendiri.
+Mahasiswa,Shafira Ragoan,Desain Komunikasi Visual,2021061040,password,Login mahasiswa; hanya dapat melihat profil dan pengajuannya sendiri.
+Mahasiswa,Muhammad Ega Fathoni,Desain Komunikasi Visual,2021061069,password,Login mahasiswa; hanya dapat melihat profil dan pengajuannya sendiri.
+Mahasiswa,Ahmad Firdaus Ilhamsyah,Desain Komunikasi Visual,2021061074,password,Login mahasiswa; hanya dapat melihat profil dan pengajuannya sendiri.
+Mahasiswa,Frianka Shabetra,Desain Komunikasi Visual,2022061001,password,Login mahasiswa; hanya dapat melihat profil dan pengajuannya sendiri.
+Mahasiswa,Geovandi Joses,Desain Komunikasi Visual,2022061002,password,Login mahasiswa; hanya dapat melihat profil dan pengajuannya sendiri.
+Mahasiswa,Afiat Tuzzahra,Desain Komunikasi Visual,2022061004,password,Login mahasiswa; hanya dapat melihat profil dan pengajuannya sendiri.
+Mahasiswa,Denada Fatamorgana,Desain Komunikasi Visual,2022061005,password,Login mahasiswa; hanya dapat melihat profil dan pengajuannya sendiri.
+Mahasiswa,Diah Ayu Permatasari,Desain Komunikasi Visual,2022061006,password,Login mahasiswa; hanya dapat melihat profil dan pengajuannya sendiri.
+Mahasiswa,Alzidan Zulfan Amiraz,Informatika,2019071004,password,Login mahasiswa; hanya dapat melihat profil dan pengajuannya sendiri.
+Mahasiswa,Afdonny Dimas Kurniawan Hutagalung,Informatika,2020071016,password,Login mahasiswa; hanya dapat melihat profil dan pengajuannya sendiri.
+Mahasiswa,Rizky Mahendra,Informatika,2021071012,password,Login mahasiswa; hanya dapat melihat profil dan pengajuannya sendiri.
+Mahasiswa,Muhammad Daffa Stokhorst,Informatika,2021071016,password,Login mahasiswa; hanya dapat melihat profil dan pengajuannya sendiri.
+Mahasiswa,Muhammad Dzakwan Rauhillah,Informatika,2021071021,password,Login mahasiswa; hanya dapat melihat profil dan pengajuannya sendiri.
+Mahasiswa,Agus Supriyatna,Informatika,2021071050,password,Login mahasiswa; hanya dapat melihat profil dan pengajuannya sendiri.
+Mahasiswa,Nathaniel Putra Haryanto,Informatika,2022071001,password,Login mahasiswa; hanya dapat melihat profil dan pengajuannya sendiri.
+Mahasiswa,Daffa Junichi Rahmadi,Informatika,2022071006,password,Login mahasiswa; hanya dapat melihat profil dan pengajuannya sendiri.
+Mahasiswa,Advani Rayandra Kahfi,Informatika,2022071007,password,Login mahasiswa; hanya dapat melihat profil dan pengajuannya sendiri.
+Mahasiswa,Stanley Alexsander Tamboto,Informatika,2022071008,password,Login mahasiswa; hanya dapat melihat profil dan pengajuannya sendiri.
+Mahasiswa,Dody Mulyady,Sistem Informasi,2019081091,password,Login mahasiswa; hanya dapat melihat profil dan pengajuannya sendiri.
+Mahasiswa,Fendy Fandita,Sistem Informasi,2019081115,password,Login mahasiswa; hanya dapat melihat profil dan pengajuannya sendiri.
+Mahasiswa,Asmaidin,Sistem Informasi,2019081151,password,Login mahasiswa; hanya dapat melihat profil dan pengajuannya sendiri.
+Mahasiswa,Achmad Nuno Azra Nilam,Sistem Informasi,2020081005,password,Login mahasiswa; hanya dapat melihat profil dan pengajuannya sendiri.
+Mahasiswa,Arsyad Harada Oktafajri,Sistem Informasi,2021081029,password,Login mahasiswa; hanya dapat melihat profil dan pengajuannya sendiri.
+Mahasiswa,Alfin Fauzi Habibi,Sistem Informasi,2021081083,password,Login mahasiswa; hanya dapat melihat profil dan pengajuannya sendiri.
+Mahasiswa,Maura Fauziah Aprila,Sistem Informasi,2021081099,password,Login mahasiswa; hanya dapat melihat profil dan pengajuannya sendiri.
+Mahasiswa,Rezi Pamulla Sufilin,Sistem Informasi,2021081100,password,Login mahasiswa; hanya dapat melihat profil dan pengajuannya sendiri.
+Mahasiswa,Chairul Khuldan Hermansyah,Sistem Informasi,2022081001,password,Login mahasiswa; hanya dapat melihat profil dan pengajuannya sendiri.
+Mahasiswa,Dewa Ardhana,Sistem Informasi,2022081004,password,Login mahasiswa; hanya dapat melihat profil dan pengajuannya sendiri.
+Mahasiswa,Akbar Purnomo,Teknik Sipil,2019091031,password,Login mahasiswa; hanya dapat melihat profil dan pengajuannya sendiri.
+Mahasiswa,Salman Al Farisi Hyuningkartiko,Teknik Sipil,2019091044,password,Login mahasiswa; hanya dapat melihat profil dan pengajuannya sendiri.
+Mahasiswa,Muhammad Zaini,Teknik Sipil,2020091022,password,Login mahasiswa; hanya dapat melihat profil dan pengajuannya sendiri.
+Mahasiswa,Aditya Arif Pratama Purbantoro,Teknik Sipil,2020091041,password,Login mahasiswa; hanya dapat melihat profil dan pengajuannya sendiri.
+Mahasiswa,Ade Ameliyana Putri,Teknik Sipil,2022091001,password,Login mahasiswa; hanya dapat melihat profil dan pengajuannya sendiri.
+Mahasiswa,Cindy Ayu Selly Kinasih,Teknik Sipil,2022091002,password,Login mahasiswa; hanya dapat melihat profil dan pengajuannya sendiri.
+Mahasiswa,Elsa Ismaya Cokro Rahayu,Teknik Sipil,2022091008,password,Login mahasiswa; hanya dapat melihat profil dan pengajuannya sendiri.
+Mahasiswa,Tyrese Alvionda,Teknik Sipil,2022091009,password,Login mahasiswa; hanya dapat melihat profil dan pengajuannya sendiri.
+Mahasiswa,Amara Maharani Bastian,Teknik Sipil,2022091011,password,Login mahasiswa; hanya dapat melihat profil dan pengajuannya sendiri.
+Mahasiswa,Muhammad Bagus Saputro,Teknik Sipil,2022091013,password,Login mahasiswa; hanya dapat melihat profil dan pengajuannya sendiri.
+Mahasiswa,Mohamad Rendy Fauzhan Fadillah,Arsitektur,2019101017,password,Login mahasiswa; hanya dapat melihat profil dan pengajuannya sendiri.
+Mahasiswa,Daffa Hanif Setiawan,Arsitektur,2019101063,password,Login mahasiswa; hanya dapat melihat profil dan pengajuannya sendiri.
+Mahasiswa,Bagus Prasodjo,Arsitektur,2020101040,password,Login mahasiswa; hanya dapat melihat profil dan pengajuannya sendiri.
+Mahasiswa,Muhammad Sulthan Shofwan,Arsitektur,2021101015,password,Login mahasiswa; hanya dapat melihat profil dan pengajuannya sendiri.
+Mahasiswa,Nazwa Jelang Safitri,Arsitektur,2021101016,password,Login mahasiswa; hanya dapat melihat profil dan pengajuannya sendiri.
+Mahasiswa,Aditiya Hermansyah,Arsitektur,2022101003,password,Login mahasiswa; hanya dapat melihat profil dan pengajuannya sendiri.
+Mahasiswa,Gifary Audi Akbar,Arsitektur,2022101004,password,Login mahasiswa; hanya dapat melihat profil dan pengajuannya sendiri.
+Mahasiswa,Daphne Louisa Sharifah,Arsitektur,2022101005,password,Login mahasiswa; hanya dapat melihat profil dan pengajuannya sendiri.
+Mahasiswa,Darell Alif Bintang Faisa,Arsitektur,2022101008,password,Login mahasiswa; hanya dapat melihat profil dan pengajuannya sendiri.
+Mahasiswa,Surya Hardian Saputra,Arsitektur,2022101009,password,Login mahasiswa; hanya dapat melihat profil dan pengajuannya sendiri.
+Mahasiswa,Rasyid Alief,Pendidikan Profesi Arsitek,2025211001,password,Login mahasiswa; hanya dapat melihat profil dan pengajuannya sendiri.
+Mahasiswa,Fadel Bryan Subandi,Pendidikan Profesi Arsitek,2025211002,password,Login mahasiswa; hanya dapat melihat profil dan pengajuannya sendiri.
+Mahasiswa,Nanda Lukdianto,Pendidikan Profesi Arsitek,2025211004,password,Login mahasiswa; hanya dapat melihat profil dan pengajuannya sendiri.
+Dosen PA,"Dr. Rufman Iman Akbar Effendi, S.E., M.Kom., M.M",Mahasiswa bimbingan berdasarkan advisor_name pada sampel,dosen_dr_rufman_iman_akbar_effendi_se_mkom_mm,password,Akun demo dari nama pembimbing pada workbook; akses hanya untuk mahasiswa yang ditautkan.
+Dosen PA,"Drs. Johannes Hamonangan Siregar, M.Ed, PhD.",Mahasiswa bimbingan berdasarkan advisor_name pada sampel,dosen_drs_johannes_hamonangan_siregar_m_ed_phd,password,Akun demo dari nama pembimbing pada workbook; akses hanya untuk mahasiswa yang ditautkan.
+Dosen PA,"Prof. Dr. Ir. Agustinus Agus Setiawan, S.T., M.T., IPM",Mahasiswa bimbingan berdasarkan advisor_name pada sampel,dosen_prof_dr_ir_agustinus_agus_setiawan_s_t_m_t_ipm,password,Akun demo dari nama pembimbing pada workbook; akses hanya untuk mahasiswa yang ditautkan.
+Dosen PA,"Ar. Melania Lidwina Pandiangan, S.T., M.T., IAI.",Mahasiswa bimbingan berdasarkan advisor_name pada sampel,dosen_ar_melania_lidwina_pandiangan_s_t_m_t_iai,password,Akun demo dari nama pembimbing pada workbook; akses hanya untuk mahasiswa yang ditautkan.
+Kaprodi,"Dr Cahyono Budy Santoso, S.T., M.M.S.I.",Sistem Informasi,dosen_cahyono_budy_santoso,password,"Akun Kaprodi Sistem Informasi; bukan akun Dosen PA."

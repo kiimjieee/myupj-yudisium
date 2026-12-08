@@ -1,0 +1,65 @@
+/* Styles for the Yudisium application detail page only. */
+.application-detail-grid {
+    grid-template-columns: minmax(0, 1fr) !important;
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+}
+.application-detail-grid > .stack-col,
+.application-detail-grid .glass-card,
+.application-detail-grid .upload-form,
+.application-detail-grid .upload-form > div {
+    min-width: 0;
+    max-width: 100%;
+}
+.application-detail-grid .upload-form {
+    width: 100%;
+    grid-template-columns: minmax(0, .9fr) minmax(0, 1.35fr) auto;
+    align-items: end;
+}
+.application-detail-grid .upload-form label,
+.application-detail-grid .upload-form input[type="file"],
+.application-detail-grid .upload-form select {
+    display: block;
+    width: 100%;
+    min-width: 0;
+    max-width: 100%;
+    box-sizing: border-box;
+}
+.application-detail-grid .upload-form > button {
+    align-self: end;
+    white-space: nowrap;
+}
+.application-readonly-note {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    margin: 12px 0 14px;
+    padding: 12px 14px;
+    border: 1px solid #d8e5f3;
+    border-radius: 10px;
+    background: #f3f7fc;
+    color: #526b87;
+    font-size: 11px;
+    line-height: 1.5;
+}
+.application-readonly-note strong { color: #244d78; font-size: 12px; }
+@media (max-width: 900px) {
+    .application-detail-grid .upload-form {
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr);
+    }
+    .application-detail-grid .upload-form > button {
+        grid-column: 1 / -1;
+        justify-self: start;
+    }
+}
+@media (max-width: 760px) {
+    .application-detail-grid .upload-form {
+        grid-template-columns: minmax(0, 1fr);
+    }
+    .application-detail-grid .upload-form > button {
+        grid-column: auto;
+        justify-self: stretch;
+        width: 100%;
+    }
+}

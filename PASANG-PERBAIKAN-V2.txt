@@ -1,0 +1,32 @@
+MYUPJ YUDISIUM — PERBAIKAN DOKUMEN & ROLE (V2)
+
+Isi:
+- Upload dokumen dibatasi hanya untuk mahasiswa pemilik pengajuan.
+- Kaprodi dapat memverifikasi pengajuan dan dokumen mahasiswa di prodinya.
+- Sekprodi tidak mendapat akses upload atau verifikasi.
+- Tampilan detail pengajuan menggunakan CSS terpisah agar tidak mengubah halaman login.
+- Template login dan ubah password dikembalikan ke versi source final; ukuran logo dikunci agar tidak meluber.
+
+CARA MEMASANG
+1. Hentikan server Laravel dengan Ctrl+C.
+2. Backup project terlebih dahulu.
+3. Ekstrak isi ZIP ini langsung ke:
+   C:\xampp\htdocs\myupj-yudisium-srs
+4. Pilih Replace jika Windows meminta konfirmasi.
+5. Jalankan dari PowerShell pada folder project:
+   php artisan view:clear
+   php artisan optimize:clear
+6. Jalankan kembali:
+   php artisan serve --host=127.0.0.1 --port=8000
+7. Buka http://127.0.0.1:8000 dan tekan Ctrl+F5.
+
+TIDAK PERLU:
+- migrate atau migrate:fresh
+- menghapus database
+- mengganti .env atau folder vendor
+
+PENJELASAN FILE:
+- public/css/app.css dipulihkan ke versi dasar project final.
+- application-detail-fix.css hanya dimuat oleh layout aplikasi setelah login.
+- auth-logo-fix.css hanya dimuat oleh halaman login dan ubah password.
+- File migration dan database tidak diubah.

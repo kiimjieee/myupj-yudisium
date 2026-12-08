@@ -1,0 +1,55 @@
+PERBAIKAN ELIGIBILITY MAHASISWA DEMO SISTEM INFORMASI
+=====================================================
+
+Tujuan
+------
+Membuat DEMO-SIF-001 menampilkan seluruh persyaratan akademik simulasi sebagai
+Terpenuhi, sehingga mahasiswa tinggal mengunggah POB dan sertifikat untuk
+menjalankan uji alur Dosen PA -> Kaprodi -> Unit/BP.
+
+Akar masalah
+------------
+Seeder menyimpan nilai simulasi dalam academic_data.course_summary, tetapi
+AcademicEligibilityService tetap mencari mata kuliah di katalog resmi. Katalog
+KOTA/MKU/wajib pilihan/pilihan pada instalasi ini masih placeholder, sehingga
+layar menampilkan KOTA 0/5 dan MKU/katalog belum dipetakan.
+
+Perubahan
+---------
+Hanya file app/Services/AcademicEligibilityService.php yang diganti.
+Perhitungan simulasi diterapkan HANYA untuk NIM DEMO-SIF-001 dengan
+legacy_snapshot.is_simulation=true. Data mahasiswa lain dan katalog resmi
+tidak diubah. Seluruh detail tetap diberi label SIMULASI DEMO - bukan
+transkrip resmi.
+
+Cara pasang
+-----------
+1. Backup folder project.
+2. Ekstrak isi ZIP langsung ke:
+   C:\xampp\htdocs\myupj-yudisium-srs
+3. Replace file saat diminta.
+4. Jalankan PowerShell dari folder project:
+
+   php artisan view:clear
+   php artisan optimize:clear
+
+5. Refresh halaman mahasiswa DEMO-SIF-001 dengan Ctrl+F5.
+
+Tidak perlu migration atau menjalankan seeder ulang.
+Jangan jalankan migrate:fresh atau db:seed.
+
+Hasil yang diharapkan
+---------------------
+- Total SKS: Terpenuhi (146/144, simulasi)
+- IPK: Terpenuhi (3.50/2.00, simulasi)
+- KOTA: Terpenuhi (5 rumpun/20 SKS, simulasi)
+- MKU: Terpenuhi (4 mata kuliah, simulasi)
+- Wajib pilihan: Terpenuhi (minimal 1, simulasi)
+- Mata kuliah pilihan: Terpenuhi (minimal 1, simulasi)
+- POB dan sertifikat tetap Belum Diunggah sampai mahasiswa mengunggahnya.
+
+Catatan
+-------
+Ini adalah fixture fiktif untuk menguji alur aplikasi lokal, bukan data akademik
+resmi. Untuk mahasiswa nyata, sistem tetap menggunakan data transkrip/katalog
+dan proses verifikasi Unit/Biro Pendidikan sesuai prosedur.

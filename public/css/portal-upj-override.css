@@ -1,0 +1,271 @@
+/* MyUPJ Yudisium - visual alignment layer v2026.11.24.1
+   Loaded after app.css so these rules override older cached/base styles. */
+:root {
+  --portal-blue: #245796;
+  --portal-blue-deep: #16477f;
+  --portal-blue-dark: #11345d;
+  --portal-orange: #f39b12;
+  --portal-canvas: #f5f6f8;
+  --portal-border: #e4e8ee;
+  --portal-text: #24364b;
+  --portal-muted: #738196;
+  --portal-shadow: 0 2px 8px rgba(20, 45, 78, .07);
+}
+
+html { scroll-behavior: smooth; }
+body.app-body {
+  background: var(--portal-canvas) !important;
+  color: var(--portal-text) !important;
+  font-family: "DM Sans", Arial, sans-serif;
+}
+.app-shell::before, .app-shell::after { display: none !important; }
+
+/* Portal UPJ header and same-blue navigation bar. */
+.upj-header {
+  background: linear-gradient(110deg, #315da5 0%, #20558f 52%, #0d477f 100%) !important;
+  box-shadow: none !important;
+}
+.upj-header-inner {
+  max-width: 1500px !important;
+  min-height: 126px !important;
+  padding: 18px clamp(18px, 4.5vw, 48px) !important;
+}
+.upj-logo {
+  width: 78px !important; height: 78px !important; flex-basis: 78px !important;
+  padding: 3px !important; border-radius: 19px !important; background: #fff !important;
+}
+.upj-logo img { width: 100%; height: 100%; object-fit: contain; border-radius: 16px; }
+.identity-copy small { font-size: 13px !important; letter-spacing: .1px !important; }
+.identity-copy strong { font-size: clamp(19px, 2vw, 24px) !important; }
+.identity-copy em { font-size: 11px !important; }
+.header-icon-button { width: 40px !important; height: 40px !important; }
+.main-nav {
+  background: linear-gradient(110deg, #31599a 0%, #1e4e88 100%) !important;
+  border: 0 !important; box-shadow: 0 2px 7px rgba(23, 57, 99, .12) !important;
+  backdrop-filter: none !important;
+}
+.main-nav-inner {
+  max-width: 1500px !important; min-height: 55px !important;
+  padding: 0 clamp(14px, 4.5vw, 48px) !important; gap: 3px !important;
+}
+.nav-link {
+  min-height: 55px !important; padding: 16px 16px 14px !important;
+  color: rgba(255,255,255,.94) !important; font-size: 12px !important;
+  border-bottom: 3px solid transparent !important; background: transparent !important;
+}
+.nav-icon { color: rgba(255,255,255,.84) !important; }
+.nav-link:hover { background: rgba(255,255,255,.10) !important; color: #fff !important; }
+.nav-link.active {
+  background: rgba(255,255,255,.08) !important; color: #fff !important;
+  border-bottom-color: var(--portal-orange) !important;
+}
+
+/* Same content rhythm for all roles. */
+.main-area { min-height: calc(100vh - 181px) !important; background: transparent !important; }
+.page-content {
+  width: min(100%, 1500px) !important;
+  padding: 23px clamp(15px, 3.3vw, 42px) 34px !important;
+}
+.breadcrumb { margin-bottom: 17px !important; font-size: 11px !important; color: #8995a4 !important; }
+.breadcrumb strong { color: #344a64 !important; }
+.page-heading h1, .student-page-heading h1, .student-welcome h1 {
+  color: #142f52 !important; font-size: clamp(23px, 2.4vw, 29px) !important;
+  line-height: 1.2 !important; letter-spacing: -.45px !important;
+}
+.page-heading { margin-bottom: 20px !important; }
+.glass-card, .panel, .stat-card, .glass-accordion {
+  background: #fff !important; border: 1px solid var(--portal-border) !important;
+  border-radius: 10px !important; box-shadow: var(--portal-shadow) !important;
+  backdrop-filter: none !important; -webkit-backdrop-filter: none !important;
+}
+.glass-card, .panel { padding: 19px !important; }
+.glass-card h2, .panel h2 { color: #1e3f68 !important; font-size: 15px !important; }
+.glass-card h3, .panel h3 { color: #2d527b !important; }
+.section-title-row, .panel-head { margin-bottom: 13px !important; }
+.role-scope { background: #edf3fa !important; border: 1px solid #dce6f1 !important; color: #49647f !important; box-shadow: none !important; border-radius: 7px !important; }
+.footer { background: #fff !important; border-top: 1px solid var(--portal-border) !important; color: #78879a !important; }
+
+/* Dashboard cards: consistent compact grid, never oversized or stacked on desktop. */
+.stats-grid { display: grid !important; grid-template-columns: repeat(4, minmax(0, 1fr)) !important; gap: 12px !important; }
+.stats-grid.three { grid-template-columns: repeat(3, minmax(0, 1fr)) !important; }
+.stat-card { min-width: 0; min-height: 100px !important; padding: 15px 16px !important; }
+.stat-card > span { font-size: 10px !important; color: #667990 !important; }
+.stat-card > strong { font-size: 25px !important; color: #1c4c7c !important; margin: 6px 0 3px !important; }
+.stat-card small { font-size: 10px !important; color: #8491a1 !important; }
+.content-grid { gap: 15px !important; }
+.staff-dashboard-grid { display: grid !important; grid-template-columns: minmax(0, 1.6fr) minmax(270px, .8fr) !important; gap: 15px !important; }
+.quick-action { min-height: 58px !important; border: 1px solid #e5eaf0 !important; border-radius: 8px !important; background: #fff !important; }
+.quick-action:hover { background: #f6f9fd !important; border-color: #cad9e9 !important; }
+
+/* Student page uses the exact two-column placement from the supplied SIAKAD screenshot. */
+.student-page-heading { margin: 0 0 18px !important; }
+.student-portal-layout {
+  display: grid !important;
+  grid-template-columns: minmax(285px, 330px) minmax(0, 1fr) !important;
+  gap: 18px !important; align-items: start !important;
+}
+.student-portal-layout .step-card {
+  position: static !important; padding: 0 !important; overflow: hidden !important;
+  background: #fff !important; border: 1px solid #e2e7ed !important;
+  border-radius: 8px !important; box-shadow: var(--portal-shadow) !important;
+}
+.step-card-head {
+  min-height: 52px !important; padding: 13px 15px !important;
+  background: #174f89 !important; border-radius: 0 !important;
+}
+.step-card-head h2 { margin: 0 !important; color: #fff !important; font-size: 15px !important; }
+.step-card-head p, .step-head-icon { display: none !important; }
+.student-steps { padding: 12px 11px 7px !important; }
+.student-step { padding: 11px 9px !important; margin: 0 0 5px !important; border-radius: 8px !important; gap: 9px !important; }
+.student-step.is-current {
+  background: #f39b12 !important; color: #fff !important;
+  box-shadow: none !important;
+}
+.student-step.is-current .step-number { color: #9b5d00 !important; background: #fff !important; border-color: #fff !important; }
+.student-step.is-current .step-copy strong, .student-step.is-current .step-copy small { color: #fff !important; }
+.student-step:not(.is-current):hover, .student-step.is-available { background: #f1f5fa !important; }
+.step-number { width: 32px !important; height: 32px !important; flex: 0 0 32px !important; }
+.step-copy strong { font-size: 11px !important; }
+.step-copy small { font-size: 9px !important; }
+.student-eligibility-panel {
+  min-width: 0 !important; padding: 17px 19px !important;
+  background: #fff !important; border: 1px solid #dfe5ec !important;
+  border-top: 2px solid #164f8b !important; border-radius: 8px !important;
+  box-shadow: var(--portal-shadow) !important;
+}
+.student-eligibility-head { padding-bottom: 12px !important; }
+.student-eligibility-head h2 { color: #1f2e40 !important; font-size: 15px !important; }
+.student-profile-grid { gap: 0 22px !important; }
+.student-profile-item { padding: 9px 2px !important; border-bottom: 1px solid #edf0f3 !important; }
+.student-profile-item span { color: #5d7db7 !important; font-size: 10px !important; }
+.student-profile-item strong { color: #26384c !important; font-size: 11px !important; }
+.eligibility-banner { border-radius: 6px !important; }
+.eligibility-check-section .check-row { padding: 8px 0 !important; }
+.student-primary-actions { justify-content: flex-end !important; }
+.student-primary-actions .button { min-width: 136px !important; }
+
+/* Tables, forms and buttons: readable and compact across every module. */
+.table-wrap { width: 100% !important; max-width: 100% !important; overflow-x: auto !important; border: 1px solid #e4e9ef !important; border-radius: 8px !important; }
+table { width: 100% !important; font-size: 11px !important; }
+th { background: #edf2f8 !important; color: #536e8e !important; font-size: 9px !important; }
+th, td { padding: 10px 11px !important; border-bottom: 1px solid #e9edf2 !important; }
+tbody tr:hover { background: #f7f9fc !important; }
+.button {
+  width: auto !important; max-width: 100% !important; min-width: 0 !important;
+  min-height: 34px !important; height: auto !important; padding: 7px 12px !important;
+  border-radius: 7px !important; font-size: 11px !important; line-height: 1.25 !important;
+  white-space: normal !important; text-transform: none !important; letter-spacing: 0 !important;
+}
+.button-primary { background: #1d5a9c !important; border-color: #1d5a9c !important; color: #fff !important; }
+.button-primary:hover { background: #164b83 !important; }
+.button-light { background: #edf3fa !important; border-color: #d7e3ef !important; color: #285887 !important; }
+.button-ghost { background: #fff !important; border-color: #dce5ee !important; color: #526a84 !important; }
+.button-small { min-height: 29px !important; padding: 5px 9px !important; font-size: 10px !important; }
+.button-xs { min-height: 26px !important; padding: 4px 8px !important; font-size: 9px !important; }
+.button-full { display: flex !important; width: 100% !important; min-height: 40px !important; }
+.button-row { display: flex !important; flex-wrap: wrap !important; align-items: center !important; gap: 7px !important; }
+.button-row .button { flex: 0 1 auto !important; }
+button:not(.button):not(.login-toggle):not(.profile-logout) {
+  width: auto; min-height: 33px; max-width: 100%; padding: 6px 10px;
+  border-radius: 7px; font-size: 11px; line-height: 1.25;
+}
+button[type="submit"] { cursor: pointer; }
+button:disabled, .button:disabled { opacity: .5 !important; cursor: not-allowed !important; transform: none !important; }
+input, select, textarea { max-width: 100% !important; font-size: 12px !important; }
+.form-stack input, .form-stack select, .form-stack textarea,
+.upload-form input, .upload-form select, .unit-review-form input,
+.unit-review-form select, .unit-review-form textarea {
+  min-height: 37px !important; border: 1px solid #ccd8e5 !important;
+  border-radius: 7px !important; background: #fff !important;
+}
+.form-stack label, .unit-review-form label { font-size: 11px !important; color: #526981 !important; }
+.status-pill { font-size: 9px !important; padding: 4px 8px !important; }
+.alert { border-radius: 7px !important; font-size: 11px !important; }
+
+/* Authentication uses the same institutional blue palette. */
+.login-body { background: linear-gradient(135deg, #173e70, #285b9e 55%, #12365e) !important; }
+.login-card { border-radius: 14px !important; box-shadow: 0 18px 45px rgba(8, 31, 59, .22) !important; }
+.login-card .button-primary { min-height: 42px !important; }
+
+@media (max-width: 1050px) {
+  .stats-grid, .stats-grid.four { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; }
+  .staff-dashboard-grid { grid-template-columns: minmax(0, 1fr) !important; }
+}
+@media (max-width: 760px) {
+  .upj-header-inner { min-height: 88px !important; padding: 12px 14px !important; }
+  .upj-logo { width: 53px !important; height: 53px !important; flex-basis: 53px !important; }
+  .identity-copy small { font-size: 9px !important; }
+  .identity-copy strong { font-size: 14px !important; }
+  .identity-copy em { display: none !important; }
+  .main-nav-inner { padding: 0 10px !important; min-height: 48px !important; }
+  .nav-link { min-height: 48px !important; padding: 13px 11px 11px !important; font-size: 10px !important; }
+  .page-content { padding: 16px 13px 25px !important; }
+  .student-portal-layout { grid-template-columns: minmax(0, 1fr) !important; gap: 12px !important; }
+  .student-portal-layout .step-card { position: static !important; }
+  .student-profile-grid { grid-template-columns: minmax(0, 1fr) !important; }
+  .page-heading, .student-page-heading { align-items: flex-start !important; flex-direction: column !important; gap: 7px !important; }
+  .stats-grid, .stats-grid.four, .stats-grid.three { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; }
+  .glass-card, .panel { padding: 14px !important; }
+  .student-eligibility-panel { padding: 14px !important; }
+  .upload-form { grid-template-columns: minmax(0, 1fr) !important; }
+}
+@media (max-width: 430px) {
+  .stats-grid, .stats-grid.four, .stats-grid.three { grid-template-columns: minmax(0, 1fr) !important; }
+  .identity-copy strong { font-size: 12px !important; }
+  .profile-trigger-copy { display: none !important; }
+  .button-row .button { flex: 0 1 auto !important; }
+}
+
+
+/* FIX: user profile dropdown was clipped by the header's overflow:hidden.
+   Keep the header above the navigation while allowing the account menu to extend. */
+.upj-header {
+    position: relative !important;
+    overflow: visible !important;
+    z-index: 50 !important;
+}
+.upj-header::before,
+.upj-header::after {
+    pointer-events: none !important;
+    z-index: 0 !important;
+}
+.upj-header-inner {
+    position: relative !important;
+    z-index: 51 !important;
+}
+.header-tools {
+    position: relative !important;
+    z-index: 100 !important;
+}
+.profile-menu {
+    position: relative !important;
+    z-index: 101 !important;
+}
+.profile-menu[open] {
+    z-index: 1000 !important;
+}
+.profile-trigger {
+    position: relative;
+    z-index: 1001;
+}
+.profile-dropdown {
+    position: absolute !important;
+    top: calc(100% + 10px) !important;
+    right: 0 !important;
+    z-index: 1002 !important;
+    display: block;
+    width: 250px;
+    max-width: min(320px, calc(100vw - 24px));
+    max-height: min(70vh, 420px);
+    overflow-y: auto;
+}
+.main-nav {
+    position: relative !important;
+    z-index: 10 !important;
+}
+@media (max-width: 760px) {
+    .profile-dropdown {
+        right: 0 !important;
+        width: min(270px, calc(100vw - 24px));
+    }
+}
